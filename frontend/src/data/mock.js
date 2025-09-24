@@ -186,23 +186,23 @@ export const caseStudies = [
 export const testimonials = [
   {
     name: "Sarah Chen",
-    role: "Product Manager, WellDyne",
-    company: "WellDyne Health",
-    content: "Nishant's strategic approach to UX transformed our pharmacy portal. His ability to translate complex healthcare workflows into intuitive designs was exceptional.",
+    role: "Product Manager",
+    company: "Healthcare Technology Company",
+    content: "Nishant's strategic approach to UX transformed our healthcare portal. His ability to translate complex medical workflows into intuitive designs was exceptional.",
     rating: 5
   },
   {
     name: "Michael Rodriguez", 
     role: "Engineering Lead",
-    company: "DaVita",
+    company: "Digital Health Platform",
     content: "Working with Nishant was a game-changer. He bridged the gap between design and engineering seamlessly, delivering solutions that actually work in the real world.",
     rating: 5
   },
   {
     name: "Dr. Jennifer Walsh",
     role: "Clinical Director",
-    company: "Orchestra Rx",
-    content: "Nishant understood our complex pharmaceutical workflows and created designs that our staff actually enjoy using. The improvement in efficiency has been remarkable.",
+    company: "Hospital Management System",
+    content: "Nishant understood our complex healthcare workflows and created designs that our medical staff actually enjoy using. The improvement in efficiency has been remarkable.",
     rating: 5
   }
 ];
