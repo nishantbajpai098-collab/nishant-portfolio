@@ -31,12 +31,12 @@ const Hero = () => {
         <div className="max-w-5xl mx-auto text-center">
           
           {/* Personal Brand Logo */}
-          <div className="flex justify-center mb-8">
+          <div className="flex justify-center mb-8 animate-scale-in">
             <div className="relative">
-              <div className="h-24 w-24 bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-600 rounded-2xl flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-500 rotate-3 hover:rotate-0">
-                <span className="text-white font-bold text-3xl tracking-wider">NV</span>
+              <div className="h-24 w-24 bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-600 rounded-2xl flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-500 rotate-3 hover:rotate-0 animate-pulse hover:animate-none">
+                <span className="text-white font-bold text-3xl tracking-wider animate-bounce-slow">NV</span>
               </div>
-              <div className="absolute -inset-4 bg-gradient-to-r from-blue-600/20 to-cyan-600/20 rounded-full blur-xl"></div>
+              <div className="absolute -inset-4 bg-gradient-to-r from-blue-600/20 to-cyan-600/20 rounded-full blur-xl animate-pulse"></div>
             </div>
           </div>
 
