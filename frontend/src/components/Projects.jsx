@@ -49,8 +49,8 @@ const Projects = () => {
               Featured Case Studies
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Strategic design solutions spanning healthcare innovation, e-commerce platforms, 
-              real estate technology, and service optimization
+              Comprehensive design solutions across healthcare systems, agricultural technology, 
+              e-commerce platforms, real estate, and enterprise applications
             </p>
           </div>
 
