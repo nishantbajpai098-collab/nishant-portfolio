@@ -61,7 +61,7 @@ const Header = () => {
             </button>
             <button 
               onClick={() => scrollToSection('publications')}
-              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-400"
+              className="text-gray-300 hover:text-blue-400 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-400"
             >
               Research
             </button>
