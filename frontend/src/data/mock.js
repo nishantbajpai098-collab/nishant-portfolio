@@ -97,30 +97,31 @@ export const caseStudies = [
   },
   {
     id: 3,
-    title: "Orchestra Rx Platform",
-    subtitle: "Pharmaceutical Workflow Optimization",
+    title: "Healthcare Communication System",
+    subtitle: "Integrated Patient Communication Platform",
     role: "UX Designer",
     duration: "4 months",
     team: "4 members", 
     year: "2022",
-    tags: ["Pharma", "Enterprise", "Workflow"],
-    challenge: "Complex interface created adoption barriers for pharmaceutical clients.",
+    tags: ["Healthcare", "Communication", "IVR System"],
+    challenge: "Healthcare staff needed an efficient system to manage patient communications, including call management and member lookup functionality.",
     process: [
-      "Created detailed wireframes for 12 key screens",
-      "Built interactive prototypes for stakeholder review",
-      "Iterative feedback loops with 15+ stakeholders",
-      "Redesigned information architecture"
+      "Designed intuitive call management interfaces with number pad integration",
+      "Created member search and contact system for healthcare staff",
+      "Developed welcome overlays and onboarding flows for new users",
+      "Built comprehensive communication tracking and history features"
     ],
     impact: {
       metrics: [
-        "55% increase in user satisfaction",
-        "40% faster client onboarding",
-        "25% reduction in training time",
-        "90% positive stakeholder feedback"
+        "55% increase in communication efficiency",
+        "40% faster member lookup process",
+        "25% reduction in call handling time",
+        "90% improvement in user workflow satisfaction"
       ]
     },
     images: [
-      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/9bwt559s_C-Before.png"
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/b2vojyji_SP67%20_%2065098%20-%20Rightway%20_%20Welcome%20Page%20Overlay.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/4jy30p65_Wellserv%20-%20Next1%20-%20SP47%20-%2062489%20_%20IVR_%20Ability%20to%20search%20member%20and%20place%20an%20outbound%20call..png"
     ],
     featured: false
   },
