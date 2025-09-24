@@ -60,16 +60,16 @@ const Hero = () => {
           {/* Hero Statement */}
           <div className="mb-8">
             <div className="relative mb-6">
-              <p className="text-2xl md:text-3xl font-semibold text-transparent bg-gradient-to-r from-blue-400 via-purple-400 to-cyan-400 bg-clip-text italic relative z-10">
+              <p className="text-2xl md:text-3xl font-semibold text-transparent bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-600 bg-clip-text italic relative z-10">
                 "Designing with strategy, building with empathy."
               </p>
-              <div className="absolute inset-0 text-2xl md:text-3xl font-semibold text-blue-400/10 italic blur-sm">
+              <div className="absolute inset-0 text-2xl md:text-3xl font-semibold text-blue-600/10 italic blur-sm">
                 "Designing with strategy, building with empathy."
               </div>
             </div>
-            <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
-              <span className="font-bold text-blue-400">M.S. in Management of Technology @ NYU</span> | Proven track record of 
-              <span className="font-semibold text-white bg-gradient-to-r from-blue-600/20 to-cyan-600/20 px-2 py-1 rounded-lg border border-blue-500/30"> improving user experiences</span> and 
+            <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+              <span className="font-bold text-blue-700">M.S. in Management of Technology @ NYU</span> | Proven track record of 
+              <span className="font-semibold text-gray-800 bg-gradient-to-r from-yellow-200 to-yellow-300 px-2 py-1 rounded-lg"> improving user experiences</span> and 
               driving higher adoption rates across healthcare and enterprise platforms.
             </p>
           </div>
