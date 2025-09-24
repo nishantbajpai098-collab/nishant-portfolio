@@ -37,19 +37,19 @@ export const skills = {
 export const caseStudies = [
   {
     id: 1,
-    title: "WellDyne Health Pharma Portal",
+    title: "Healthcare Portal Redesign",
     subtitle: "Streamlining Pharmacy Operations",
     role: "UX Strategy Lead",
     duration: "8 months",
     team: "5 members",
     year: "2023",
     tags: ["Healthcare", "Enterprise", "Dashboard Design"],
-    challenge: "Outdated workflows slowed pharmacy operations and reduced user adoption.",
+    challenge: "Complex healthcare workflows created barriers for pharmacy staff, leading to inefficient operations and reduced productivity.",
     process: [
-      "Conducted comprehensive usability testing with 25+ pharmacy staff",
-      "Mapped detailed user journeys across 6 key workflows",
-      "Redesigned dashboards and navigation in Figma",
-      "Collaborated with engineering through Jira sprints"
+      "Conducted comprehensive usability testing with healthcare professionals",
+      "Mapped detailed user journeys across key pharmacy workflows",
+      "Redesigned dashboards with intuitive navigation and clear information hierarchy",
+      "Collaborated with development teams using agile methodology"
     ],
     impact: {
       metrics: [
@@ -67,26 +67,26 @@ export const caseStudies = [
   },
   {
     id: 2,
-    title: "DaVita Healthcare Platform",
-    subtitle: "Unified Patient Experience",
+    title: "Hospital Dashboard System",
+    subtitle: "Comprehensive Healthcare Management",
     role: "Product Designer",
     duration: "6 months", 
     team: "8 members",
     year: "2023",
-    tags: ["Healthcare", "Patient Portal", "Mobile Design"],
-    challenge: "Fragmented user experience for patients and staff across multiple touchpoints.",
+    tags: ["Healthcare", "Dashboard", "Data Visualization"],
+    challenge: "Hospital staff needed a unified system to manage doctor availability, patient records, and generate comprehensive reports efficiently.",
     process: [
-      "Interviewed 40+ end-users (patients and staff)",
-      "Created unified design system",
-      "Prototyped cross-device experiences",
-      "Aligned design standards with engineering teams"
+      "Analyzed existing workflows for patient management and scheduling",
+      "Designed intuitive interfaces for doctor availability tracking",
+      "Created patient record management system with search and filtering",
+      "Developed comprehensive reporting dashboard with data visualization"
     ],
     impact: {
       metrics: [
-        "40% improvement in user satisfaction scores",
-        "35% reduction in task completion time", 
-        "Achieved 95% cross-device consistency",
-        "50% decrease in user errors"
+        "40% improvement in staff efficiency",
+        "35% reduction in scheduling conflicts", 
+        "50% faster patient record retrieval",
+        "90% accuracy in availability tracking"
       ]
     },
     images: [
