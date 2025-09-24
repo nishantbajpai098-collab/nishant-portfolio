@@ -24,8 +24,15 @@ const Header = () => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="font-bold text-2xl text-gray-900">
-            Nishant Vajpai
+          <div className="flex items-center space-x-3">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/zhjeqgf9_LOgo.svg" 
+              alt="Nishant Vajpai Logo" 
+              className="h-10 w-10 transition-transform hover:scale-110"
+            />
+            <div className="font-bold text-2xl bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              Nishant Vajpai
+            </div>
           </div>
 
           {/* Desktop Navigation */}
