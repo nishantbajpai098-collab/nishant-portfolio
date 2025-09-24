@@ -47,13 +47,13 @@ const Hero = () => {
 
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight tracking-tight">
-            <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent drop-shadow-sm">
+            <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent drop-shadow-sm animate-fade-in-left">
               Product Designer
             </span>
             <br />
-            <span className="text-gray-800 relative">
+            <span className="text-gray-800 relative animate-fade-in-right animation-delay-300">
               & Digital Strategist
-              <div className="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+              <div className="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform scale-x-0 animate-pulse transition-transform duration-500"></div>
             </span>
           </h1>
 
