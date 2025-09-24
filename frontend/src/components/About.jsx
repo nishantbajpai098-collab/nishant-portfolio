@@ -49,10 +49,10 @@ const About = () => {
 
               {/* Personal Info Cards */}
               <div className="space-y-4">
-                <Card className="border-l-4 border-l-blue-500">
+                <Card className="border-l-4 border-l-blue-500 animate-fade-in-left animation-delay-300 hover-lift">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <GraduationCap className="text-blue-500" size={20} />
+                      <GraduationCap className="text-blue-500 animate-bounce-slow" size={20} />
                       <div>
                         <div className="font-semibold text-gray-900">Education</div>
                         <div className="text-gray-600">{personalInfo.education}</div>
@@ -61,10 +61,10 @@ const About = () => {
                   </CardContent>
                 </Card>
 
-                <Card className="border-l-4 border-l-purple-500">
+                <Card className="border-l-4 border-l-purple-500 animate-fade-in-left animation-delay-400 hover-lift">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <MapPin className="text-purple-500" size={20} />
+                      <MapPin className="text-purple-500 animate-pulse" size={20} />
                       <div>
                         <div className="font-semibold text-gray-900">Location</div>
                         <div className="text-gray-600">{personalInfo.location}</div>
@@ -73,10 +73,10 @@ const About = () => {
                   </CardContent>
                 </Card>
 
-                <Card className="border-l-4 border-l-green-500">
+                <Card className="border-l-4 border-l-green-500 animate-fade-in-left animation-delay-500 hover-lift">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <Mail className="text-green-500" size={20} />
+                      <Mail className="text-green-500 animate-float" size={20} />
                       <div>
                         <div className="font-semibold text-gray-900">Contact</div>
                         <div className="text-gray-600">{personalInfo.email}</div>
