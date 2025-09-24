@@ -113,14 +113,24 @@ const Projects = () => {
                     <div className={`${study.featured ? 'lg:col-span-1' : 'lg:col-span-1'} bg-gray-100`}>
                       <div className="grid grid-cols-1 h-full">
                         {study.images.slice(0, study.featured ? 1 : 1).map((image, imgIndex) => (
-                          <div key={imgIndex} className="relative overflow-hidden h-64 lg:h-full min-h-80 rounded-lg">
+                          <div key={imgIndex} className="relative overflow-hidden h-64 lg:h-full min-h-80 rounded-lg cursor-pointer" onClick={() => viewCaseStudy(study.id)}>
                             <img
                               src={image}
                               alt={`${study.title} screenshot ${imgIndex + 1}`}
                               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 rounded-lg"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-blue-900/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <div className="absolute top-4 right-4 w-3 h-3 bg-white rounded-full opacity-0 group-hover:opacity-100 animate-pulse transition-opacity duration-500"></div>
+                            
+                            {/* Click to View Overlay */}
+                            <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                              <div className="bg-white rounded-full p-4 transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                                <Eye size={24} className="text-blue-600" />
+                              </div>
+                            </div>
+                            
+                            <div className="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                              Click to View
+                            </div>
                           </div>
                         ))}
                       </div>
