@@ -9,9 +9,11 @@ import {
   Trophy, 
   ArrowRight,
   Filter,
-  ChevronDown
+  ChevronDown,
+  Eye
 } from 'lucide-react';
 import { caseStudies } from '../data/mock';
+import ProjectModal from './ProjectModal';
 
 const Projects = () => {
   const [selectedFilter, setSelectedFilter] = useState('all');
