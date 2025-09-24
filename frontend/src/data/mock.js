@@ -240,6 +240,95 @@ export const caseStudies = [
       "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/b3bdxli7_Tidy%20laundryman.png"
     ],
     featured: false
+  },
+  {
+    id: 8,
+    title: "Healthcare Mail Order System",
+    subtitle: "Patient Enrollment & Prescription Management",
+    role: "UX Designer",
+    duration: "5 months",
+    team: "7 members",
+    year: "2023",
+    tags: ["Healthcare", "Enterprise", "Patient Portal"],
+    challenge: "Streamline patient enrollment for mail order prescriptions while improving allergy management and payment processing workflows.",
+    process: [
+      "Analyzed existing enrollment workflow pain points",
+      "Redesigned allergy information collection interfaces",
+      "Simplified payment information management system",
+      "Created intuitive prescription detail modification flows"
+    ],
+    impact: {
+      metrics: [
+        "45% reduction in enrollment abandonment",
+        "60% improvement in data accuracy",
+        "35% faster completion times",
+        "80% decrease in support calls"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/ltdnj9yb_DEV%20_%20SP7%20_%2059789%20_%20Remove%20comment%20section%20from%20allergies%20section%20while%20enrolling%20patient%20in%20Mail%20Order.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/s4wqwcgx_DEV%20_%20SP7%20_%2059792%20_%20Remove%20Payment%20Information%20Tab%20while%20enrolling%20patient%20in%20Mail%20Order.png"
+    ],
+    featured: true
+  },
+  {
+    id: 9,
+    title: "Healthcare Portal Security & UX",
+    subtitle: "Secure Authentication & Alert Systems",
+    role: "UI/UX Designer", 
+    duration: "3 months",
+    team: "5 members",
+    year: "2023",
+    tags: ["Healthcare", "Security", "User Experience"],
+    challenge: "Design secure logout functionality and prescription alert systems to enhance user safety and platform security.",
+    process: [
+      "Conducted security UX research and best practices analysis",
+      "Designed clear logout confirmation dialogs and flows",
+      "Created prescription modification alert systems",
+      "Implemented user-friendly security notifications"
+    ],
+    impact: {
+      metrics: [
+        "90% improvement in logout completion rates",
+        "50% reduction in accidental logouts",
+        "75% better user awareness of prescription changes",
+        "95% satisfaction with security transparency"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/7bt628ft_DEV%20_%20SP8%20_%2060177%20_%20Pop-up%20_%20DCP_%20Ability%20to%20logout%20from%20Davita%20Portal.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/8w6xe3ww_DEV%20_%20SP7%20_%2059451%20_%20DCP_%20Modify%20Message%20Alert%20from%20Prescription%20Details%20Page.png"
+    ],
+    featured: false
+  },
+  {
+    id: 10,
+    title: "Data Management Interface Design",
+    subtitle: "Streamlined Data Operations & User Controls",
+    role: "UI Designer",
+    duration: "2 months", 
+    team: "4 members",
+    year: "2023",
+    tags: ["Enterprise", "Data Management", "User Interface"],
+    challenge: "Create intuitive data management interfaces with clear deletion confirmations and user-friendly data operation controls.",
+    process: [
+      "Analyzed user behavior patterns in data operations",
+      "Designed clear confirmation dialogs for critical actions",
+      "Created visual hierarchy for data management functions",
+      "Implemented progressive disclosure for complex operations"
+    ],
+    impact: {
+      metrics: [
+        "85% reduction in accidental data deletion",
+        "40% faster task completion for data operations",
+        "60% improvement in user confidence",
+        "70% decrease in user errors"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/mtvvo4p9_Delete.....png"
+    ],
+    featured: false
   }
 ];
 
