@@ -113,29 +113,29 @@ const About = () => {
                 </CardContent>
               </Card>
 
-              {/* Key Achievements */}
-              <Card className="bg-gradient-to-br from-gray-50 to-blue-50 border-0">
+              {/* Professional Experience Highlight */}
+              <Card className="bg-gradient-to-br from-gray-700 to-gray-800 border-gray-600 animate-fade-in-right animation-delay-400 hover-lift hover-glow">
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
-                    <Award className="text-blue-600 mr-2" size={20} />
-                    Key Achievements
+                  <h3 className="text-xl font-semibold text-white mb-4 flex items-center">
+                    <Award className="text-blue-400 mr-2" size={20} />
+                    Professional Impact
                   </h3>
                   <div className="space-y-3">
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
-                      <p className="text-gray-700">Led design strategy for healthcare platforms serving 100,000+ users</p>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-500">
+                      <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 animate-pulse"></div>
+                      <p className="text-gray-300">Improved sprint delivery efficiency by 30% across healthcare projects</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
-                      <p className="text-gray-700">Reduced onboarding time by 30% through UX optimization</p>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-600">
+                      <div className="w-2 h-2 bg-green-400 rounded-full mt-2 animate-pulse"></div>
+                      <p className="text-gray-300">Achieved 95% client satisfaction through user-centered design approaches</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-indigo-500 rounded-full mt-2"></div>
-                      <p className="text-gray-700">Co-authored research published in Marketing Education Review</p>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-700">
+                      <div className="w-2 h-2 bg-purple-400 rounded-full mt-2 animate-pulse"></div>
+                      <p className="text-gray-300">Published research in Journal of Applied Research in Higher Education</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2"></div>
-                      <p className="text-gray-700">Designed award-winning e-commerce and real estate platforms</p>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-800">
+                      <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2 animate-pulse"></div>
+                      <p className="text-gray-300">Supporting 100+ students as Graduate Course Assistant at NYU</p>
                     </div>
                   </div>
                 </CardContent>
