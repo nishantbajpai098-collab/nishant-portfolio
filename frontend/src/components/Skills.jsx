@@ -133,13 +133,13 @@ const Skills = () => {
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             <Card className="text-center p-6 hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
-                <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-600 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="text-white" size={28} />
                 </div>
-                <h4 className="text-2xl font-bold text-gray-900 mb-2">100K+</h4>
+                <h4 className="text-2xl font-bold text-gray-900 mb-2">150K+</h4>
                 <p className="text-gray-600 font-medium">Users Impacted</p>
                 <p className="text-sm text-gray-500 mt-2">
-                  Through healthcare platform designs
+                  Across healthcare, e-commerce, and service platforms
                 </p>
               </CardContent>
             </Card>
