@@ -559,9 +559,87 @@ export const publications = [
   }
 ];
 
-export const certifications = [
-  "J2EE Certification",
-  "UX Design & Development",
-  "Machine Learning Foundation",
-  "Agile Project Management"
+export const workExperience = [
+  {
+    company: "New York University Tandon School of Engineering",
+    position: "Graduate Course Assistant",
+    location: "Brooklyn, NY",
+    duration: "09/2025 - Present",
+    achievements: [
+      "Supporting 100+ students, enhancing participation and retention",
+      "Streamlined course materials, reducing administrative delays by 20%",
+      "Collaborating on faculty research, contributing to publications and conferences"
+    ]
+  },
+  {
+    company: "Value Momentum Software Services",
+    position: "UX Strategy & Product Design Leader",
+    location: "Hyderabad, India",
+    duration: "06/2022 - 08/2024",
+    achievements: [
+      "Directed end-to-end design for U.S. healthcare clients (WellView, Davita, HealthDyne)",
+      "Improved sprint delivery efficiency by 30% through Jira and Azure DevOps",
+      "Enhanced usability scores through user research and iterative prototyping",
+      "Achieved 95% client satisfaction through stakeholder reviews",
+      "Reduced implementation defects through workflow alignment across teams"
+    ]
+  },
+  {
+    company: "Affinity Express",
+    position: "UI/UX Design Engineer", 
+    location: "Pune, India",
+    duration: "09/2020 - 12/2021",
+    achievements: [
+      "Increased onboarding efficiency by 15% through mentorship and task structuring",
+      "Improved accessibility and user retention through research and testing",
+      "Reduced design errors by 20% through standardized QA processes"
+    ]
+  },
+  {
+    company: "Ad2pro Media Solutions",
+    position: "Visual Product Designer",
+    location: "Bangalore, India", 
+    duration: "11/2019 - 09/2020",
+    achievements: [
+      "Built responsive wireframes, improving developer handoff efficiency by 15%",
+      "Created scalable visual layouts resulting in accelerated delivery",
+      "Enhanced design consistency through organized asset libraries"
+    ]
+  },
+  {
+    company: "Sun Branding Solutions",
+    position: "Executive Production",
+    location: "Bangalore, India",
+    duration: "11/2016 - 10/2019", 
+    achievements: [
+      "Produced digital and print graphics ensuring brand consistency",
+      "Coordinated project schedules to deliver 100% of assets on time",
+      "Collaborated with teams to align visuals with client brand strategies"
+    ]
+  }
+];
+
+export const education = [
+  {
+    institution: "New York University",
+    degree: "M.S. in Management of Technology",
+    location: "New York, NY",
+    duration: "09/2024 - 08/2026",
+    focus: "Product Management, Digital Innovation, UX Strategy"
+  },
+  {
+    institution: "Narsee Monjee Institute of Management Studies (NMIMS)",
+    degree: "MBA in Project & IT Management", 
+    location: "Mumbai, India",
+    duration: "06/2022 - 06/2024",
+    focus: "Strategic Management, Technology Leadership"
+  }
+];
+
+export const achievements = [
+  "Co-authored 'Student Aspirations and Academic Confidence' published in Journal of Applied Research in Higher Education (JARHE)",
+  "Participated in multiple research projects leading to publications at international conferences",
+  "Applied AI skills in research for large-scale data analysis and trend forecasting", 
+  "Improved sprint delivery efficiency by 30% across healthcare client projects",
+  "Achieved 95% client satisfaction rate through user-centered design approaches"
 ];
