@@ -31,21 +31,26 @@ const Hero = () => {
 
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
-            <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
-              UX Designer
+            <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent">
+              Product Designer
             </span>
             <br />
             <span className="text-gray-800">
-              & Product Strategist
+              & Digital Strategist
             </span>
           </h1>
 
-          {/* Subtitle */}
-          <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto leading-relaxed">
-            Bridging design thinking, product management, and research to create 
-            <span className="font-semibold text-gray-800"> user-centric solutions</span> across 
-            healthcare, enterprise, and creative automation platforms.
-          </p>
+          {/* Hero Statement */}
+          <div className="mb-8">
+            <p className="text-2xl md:text-3xl font-semibold text-blue-600 mb-4 italic">
+              "Designing with strategy, building with empathy."
+            </p>
+            <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+              M.S. in Management of Technology @ NYU | Turning complex workflows into 
+              <span className="font-semibold text-gray-800"> intuitive digital solutions</span> for 
+              healthcare, enterprise, and emerging technologies.
+            </p>
+          </div>
 
           {/* Stats */}
           <div className="flex flex-wrap justify-center items-center gap-8 mb-10">
