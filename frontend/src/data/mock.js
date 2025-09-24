@@ -9,7 +9,7 @@ export const personalInfo = {
   linkedin: "linkedin.com/in/nishant-vajpai-719511191",
   behance: "behance.net/nishantbajpai",
   orcid: "0009-0001-9078-5336",
-  bio: "UX/Product Designer with 6+ years of experience leading design and strategy across healthcare, enterprise, and creative automation platforms. Currently pursuing Master's at NYU, bridging design thinking, product management, and research to create user-centric solutions.",
+  bio: "Product Designer shaping digital experiences at the intersection of design, technology, and strategy. Currently pursuing M.S. in Management of Technology at NYU Tandon, where I blend business leadership, technology innovation, and design thinking to create user-centric solutions across healthcare, enterprise, and digital platforms.",
   yearsExperience: "6+",
   projectsCompleted: "25+",
   clientsSatisfied: "15+"
