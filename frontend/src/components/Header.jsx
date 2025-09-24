@@ -85,7 +85,7 @@ const Header = () => {
             </Button>
             <Button 
               onClick={() => scrollToSection('contact')}
-              className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 hover-lift text-white"
+              className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 hover-lift"
             >
               <Mail size={16} />
               <span>Let's Talk</span>
