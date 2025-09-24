@@ -105,7 +105,7 @@ const Projects = () => {
           {/* Projects Grid */}
           <div className="grid gap-8">
             {filteredStudies.map((study, index) => (
-              <Card key={study.id} className={`overflow-hidden hover:shadow-2xl transition-all duration-500 group transform hover:-translate-y-2 bg-gradient-to-br from-gray-800 to-gray-900 border border-gray-700 hover:border-blue-400 animate-fade-in-up hover-lift hover-glow`} style={{animationDelay: `${index * 0.1}s`}}>
+              <Card key={study.id} className={`overflow-hidden hover:shadow-2xl transition-all duration-500 group transform hover:-translate-y-2 bg-gradient-to-br from-white to-gray-50 border border-gray-100 hover:border-blue-200 animate-fade-in-up hover-lift hover-glow`} style={{animationDelay: `${index * 0.1}s`}}>
                 <div className={`grid ${study.featured ? 'lg:grid-cols-2' : 'lg:grid-cols-3'} gap-0`}>
                   
                   {/* Project Images */}
