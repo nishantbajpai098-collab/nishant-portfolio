@@ -329,6 +329,95 @@ export const caseStudies = [
       "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/mtvvo4p9_Delete.....png"
     ],
     featured: false
+  },
+  {
+    id: 11,
+    title: "Patient Journey Optimization",
+    subtitle: "Comprehensive Healthcare Workflow Design",
+    role: "Senior UX Designer",
+    duration: "6 months",
+    team: "8 members",
+    year: "2024",
+    tags: ["Healthcare", "Patient Experience", "Workflow Design"],
+    challenge: "Design end-to-end patient journey from registration to discharge, improving satisfaction and operational efficiency.",
+    process: [
+      "Mapped comprehensive patient touchpoints and interactions",
+      "Designed intuitive patient information management systems",
+      "Created streamlined appointment and flow management interfaces",
+      "Developed responsive patient portal with real-time updates"
+    ],
+    impact: {
+      metrics: [
+        "50% reduction in patient wait times",
+        "75% improvement in patient satisfaction scores",
+        "40% increase in operational efficiency",
+        "60% reduction in administrative errors"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/d0fdsw8f_Patient%20Info.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/9t2wo0tc_Patient%20Flows.png"
+    ],
+    featured: true
+  },
+  {
+    id: 12,
+    title: "Agricultural Technology Platform",
+    subtitle: "Smart Farming & Resource Management",
+    role: "Product Designer",
+    duration: "4 months",
+    team: "6 members", 
+    year: "2024",
+    tags: ["Agriculture", "IoT Platform", "Data Visualization"],
+    challenge: "Create an intuitive platform for farmers to monitor crops, manage resources, and optimize agricultural operations.",
+    process: [
+      "Conducted field research with agricultural professionals",
+      "Designed real-time monitoring dashboards for crop management",
+      "Created resource allocation and planning interfaces",
+      "Built mobile-responsive platform for field accessibility"
+    ],
+    impact: {
+      metrics: [
+        "45% improvement in crop yield optimization",
+        "60% reduction in resource wastage",
+        "80% increase in farming efficiency",
+        "90% user adoption rate among target farmers"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/07oj61f2_Farm__.png"
+    ],
+    featured: false
+  },
+  {
+    id: 13,
+    title: "Healthcare Savings & Benefits Portal",
+    subtitle: "Patient Financial Management System",
+    role: "UX Designer",
+    duration: "3 months",
+    team: "5 members",
+    year: "2024", 
+    tags: ["Healthcare", "Financial", "Patient Portal"],
+    challenge: "Design a user-friendly system for managing healthcare savings cards, benefits, and financial assistance programs.",
+    process: [
+      "Researched patient financial challenges and pain points",
+      "Designed clear savings card management interfaces",
+      "Created intuitive benefit enrollment and tracking systems",
+      "Implemented transparent pricing and cost estimation tools"
+    ],
+    impact: {
+      metrics: [
+        "70% increase in savings program enrollment",
+        "55% improvement in cost transparency",
+        "45% reduction in billing inquiries",
+        "85% patient satisfaction with financial clarity"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/qledfjmt_E-Dav%20_%20%2846711%29_%20Remove%20Savings%20Card.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/gsxsqrwd_F-Dav%20_%20%2849599%29_%201st%20page-1.png"
+    ],
+    featured: true
   }
 ];
 
