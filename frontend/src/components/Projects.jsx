@@ -136,7 +136,7 @@ const Projects = () => {
                           )}
                         </div>
                         
-                        <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+                        <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-cyan-600 group-hover:bg-clip-text transition-all duration-300">
                           {study.title}
                         </h3>
                         <p className="text-lg text-gray-600 font-medium mb-4">
