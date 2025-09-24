@@ -40,7 +40,7 @@ const Projects = () => {
         <div className="absolute top-20 right-1/4 w-3 h-3 bg-cyan-400 rounded-full animate-pulse delay-1000"></div>
         <div className="absolute bottom-20 left-1/3 w-1 h-1 bg-indigo-400 rounded-full animate-pulse delay-2000"></div>
       </div>
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-7xl mx-auto">
           
           {/* Section Header */}
