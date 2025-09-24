@@ -16,7 +16,7 @@ const About = () => {
               About Me
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Passionate about creating meaningful digital experiences that solve real-world problems
+              Future-ready Product Designer at the intersection of design, technology, and business strategy
             </p>
           </div>
 
