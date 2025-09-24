@@ -418,6 +418,94 @@ export const caseStudies = [
       "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/gsxsqrwd_F-Dav%20_%20%2849599%29_%201st%20page-1.png"
     ],
     featured: true
+  },
+  {
+    id: 14,
+    title: "Pharmacy Home Delivery Platform",
+    subtitle: "White-Label Healthcare Service Portal",
+    role: "UI/UX Designer",
+    duration: "4 months",
+    team: "6 members",
+    year: "2024",
+    tags: ["Healthcare", "E-commerce", "White Label"],
+    challenge: "Create a comprehensive white-label platform for pharmacy home delivery services with customizable branding and user-friendly interfaces.",
+    process: [
+      "Designed flexible white-label system architecture",
+      "Created branded portal interfaces with consistent design systems",
+      "Developed coming soon and onboarding page templates",
+      "Built responsive layouts for multiple healthcare service providers"
+    ],
+    impact: {
+      metrics: [
+        "90% client satisfaction with branding flexibility",
+        "65% faster deployment for new pharmacy partners",
+        "80% improvement in patient onboarding completion",
+        "50% reduction in setup time for new services"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/og300ok5_SP64%20_%2056712%20-%20_Apply%20Liviniti%20to%20top%20left%20and%20bottom%20left%20of%20portal%20page_%20White%20Label%20_%20Liviniti%20_%20Logo.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/77bj7m60_SP65%20_%2061855%20-%20White%20Label%20_%20Liviniti%20_%20Splash%20Page-Coming%20Soon.png"
+    ],
+    featured: true
+  },
+  {
+    id: 15,
+    title: "Healthcare Welcome & Onboarding System",
+    subtitle: "Multi-Portal User Experience Design",
+    role: "UX Designer",
+    duration: "2 months",
+    team: "4 members",
+    year: "2024",
+    tags: ["Healthcare", "Onboarding", "User Experience"],
+    challenge: "Design seamless welcome overlays and onboarding experiences across multiple healthcare portals to improve user engagement and reduce abandonment.",
+    process: [
+      "Analyzed user journey patterns across different healthcare portals",
+      "Designed contextual welcome overlays with clear value propositions",
+      "Created step-by-step onboarding flows for different user types",
+      "Implemented progressive disclosure for complex healthcare processes"
+    ],
+    impact: {
+      metrics: [
+        "75% improvement in user onboarding completion",
+        "60% reduction in user confusion during first visit",
+        "45% increase in feature adoption",
+        "80% positive feedback on clarity and guidance"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/uccudvb1_SP67%20_%2065098%20-%20Rightway%20_%20Welcome%20Page%20Overlay.png"
+    ],
+    featured: false
+  },
+  {
+    id: 16,
+    title: "Advanced Communication & Call Management",
+    subtitle: "Healthcare IVR & Telephony Integration",
+    role: "Product Designer",
+    duration: "5 months",
+    team: "7 members",
+    year: "2023",
+    tags: ["Healthcare", "Communication", "Enterprise System"],
+    challenge: "Design intuitive interfaces for healthcare staff to manage patient communications through integrated voice response systems and call management.",
+    process: [
+      "Researched healthcare communication workflows and pain points",
+      "Designed streamlined member search and contact interfaces",
+      "Created integrated telephony system with Amazon Connect",
+      "Built comprehensive call initiation and management tools"
+    ],
+    impact: {
+      metrics: [
+        "80% improvement in call handling efficiency",
+        "65% reduction in patient wait times",
+        "90% staff satisfaction with communication tools",
+        "55% decrease in missed patient connections"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/u1o96gn4_Wellserv%20-%20Next1%20-%20SP47%20-%2062489%20_%20IVR_%20Ability%20to%20search%20member%20and%20place%20an%20outbound%20call..png"
+    ],
+    featured: false
   }
 ];
 
