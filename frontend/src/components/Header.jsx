@@ -43,7 +43,7 @@ const Header = () => {
           <nav className="hidden md:flex items-center space-x-8">
             <button 
               onClick={() => scrollToSection('about')}
-              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-100"
+              className="text-gray-300 hover:text-blue-400 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-100"
             >
               About
             </button>
