@@ -17,7 +17,7 @@ import { Toaster } from './components/ui/toaster';
 
 const Portfolio = () => {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gray-900">
       <Header />
       <main>
         <Hero />
