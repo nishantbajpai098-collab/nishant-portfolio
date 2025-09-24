@@ -18,19 +18,19 @@ export const personalInfo = {
 export const skills = {
   design: [
     "User Research", "Wireframing", "Prototyping", "Usability Testing", 
-    "UI/UX Design", "Design Systems", "Information Architecture"
+    "UI/UX Design", "Design Systems", "Information Architecture", "Patient Journey Mapping"
   ],
   strategy: [
     "Product Roadmaps", "Agile Project Management", "Design Thinking",
-    "Product Strategy", "Stakeholder Management", "Cross-functional Leadership"
+    "Product Strategy", "Stakeholder Management", "Cross-functional Leadership", "Healthcare UX Strategy"
   ],
   tools: [
     "Figma", "Adobe XD", "Zeplin", "Jira", "Azure DevOps", 
-    "Tableau", "Google Analytics", "Power BI", "Miro", "Sketch"
+    "Tableau", "Google Analytics", "Power BI", "Miro", "Sketch", "InVision"
   ],
   technical: [
     "HTML/CSS", "JavaScript", "React", "Design Systems", 
-    "API Integration", "Data Visualization", "A/B Testing"
+    "API Integration", "Data Visualization", "A/B Testing", "Healthcare Compliance"
   ]
 };
 
