@@ -74,18 +74,18 @@ const Header = () => {
           </nav>
 
           {/* Desktop CTA Buttons */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden md:flex items-center space-x-4 animate-fade-in-right">
             <Button 
               variant="outline" 
               onClick={downloadResume}
-              className="flex items-center space-x-2 hover:bg-blue-50 hover:border-blue-300"
+              className="flex items-center space-x-2 hover:bg-blue-50 hover:border-blue-300 transition-all duration-300 transform hover:scale-105 hover-glow"
             >
-              <Download size={16} />
+              <Download size={16} className="animate-bounce-slow" />
               <span>Resume</span>
             </Button>
             <Button 
               onClick={() => scrollToSection('contact')}
-              className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-700"
+              className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 hover-lift"
             >
               <Mail size={16} />
               <span>Let's Talk</span>
