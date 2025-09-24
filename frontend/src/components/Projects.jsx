@@ -94,7 +94,7 @@ const Projects = () => {
           {/* Projects Grid */}
           <div className="grid gap-8">
             {filteredStudies.map((study, index) => (
-              <Card key={study.id} className="overflow-hidden hover:shadow-xl transition-all duration-300 group">
+              <Card key={study.id} className="overflow-hidden hover:shadow-2xl transition-all duration-500 group transform hover:-translate-y-2 bg-gradient-to-br from-white to-gray-50 border border-gray-100 hover:border-blue-200">
                 <div className={`grid ${study.featured ? 'lg:grid-cols-2' : 'lg:grid-cols-3'} gap-0`}>
                   
                   {/* Project Images */}
