@@ -18,6 +18,8 @@ import ProjectModal from './ProjectModal';
 const Projects = () => {
   const [selectedFilter, setSelectedFilter] = useState('all');
   const [showFilters, setShowFilters] = useState(false);
+  const [selectedProject, setSelectedProject] = useState(null);
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   // Get unique tags for filtering
   const allTags = [...new Set(caseStudies.flatMap(study => study.tags))];
@@ -28,9 +30,16 @@ const Projects = () => {
     : caseStudies.filter(study => study.tags.includes(selectedFilter));
 
   const viewCaseStudy = (id) => {
-    // Mock functionality - will be implemented with routing
-    console.log(`Viewing case study ${id}`);
-    alert(`Case study detail view will be implemented in the next iteration`);
+    const project = caseStudies.find(study => study.id === id);
+    if (project) {
+      setSelectedProject(project);
+      setIsModalOpen(true);
+    }
+  };
+
+  const closeModal = () => {
+    setIsModalOpen(false);
+    setSelectedProject(null);
   };
 
   return (
