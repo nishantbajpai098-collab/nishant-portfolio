@@ -106,7 +106,7 @@ const Hero = () => {
               onClick={scrollToContact}
               variant="outline" 
               size="lg"
-              className="border-2 border-blue-200 bg-white/80 backdrop-blur-md hover:border-blue-500 hover:text-blue-600 hover:bg-blue-50 font-semibold px-8 py-3 text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 animate-fade-in-up animation-delay-800 hover-lift"
+              className="border-2 border-blue-400/50 bg-gray-800/80 backdrop-blur-md hover:border-blue-400 hover:text-blue-400 hover:bg-gray-700 text-gray-300 font-semibold px-8 py-3 text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 animate-fade-in-up animation-delay-800 hover-lift"
             >
               Let's Collaborate
             </Button>
