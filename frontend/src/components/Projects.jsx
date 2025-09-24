@@ -241,7 +241,8 @@ const Projects = () => {
                           onClick={() => viewCaseStudy(study.id)}
                           className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white group/btn shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                         >
-                          View Full Case Study
+                          <Eye size={16} className="mr-2 group-hover/btn:scale-110 transition-transform duration-300" />
+                          View Full Design
                           <ArrowRight size={16} className="ml-2 group-hover/btn:translate-x-2 transition-transform duration-300" />
                         </Button>
                       </div>
