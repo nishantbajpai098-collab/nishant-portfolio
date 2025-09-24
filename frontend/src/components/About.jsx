@@ -123,19 +123,19 @@ const About = () => {
                   <div className="space-y-3">
                     <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-500">
                       <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 animate-pulse"></div>
-                      <p className="text-gray-700">Improved sprint delivery efficiency by 30% across healthcare projects</p>
+                      <p className="text-gray-900 font-medium">Improved sprint delivery efficiency by 30% across healthcare projects</p>
                     </div>
                     <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-600">
                       <div className="w-2 h-2 bg-green-500 rounded-full mt-2 animate-pulse"></div>
-                      <p className="text-gray-700">Achieved 95% client satisfaction through user-centered design approaches</p>
+                      <p className="text-gray-900 font-medium">Achieved 95% client satisfaction through user-centered design approaches</p>
                     </div>
                     <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-700">
                       <div className="w-2 h-2 bg-purple-500 rounded-full mt-2 animate-pulse"></div>
-                      <p className="text-gray-700">Published research in Journal of Applied Research in Higher Education</p>
+                      <p className="text-gray-900 font-medium">Published research in Journal of Applied Research in Higher Education</p>
                     </div>
                     <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-800">
                       <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2 animate-pulse"></div>
-                      <p className="text-gray-700">Supporting 100+ students as Graduate Course Assistant at NYU</p>
+                      <p className="text-gray-900 font-medium">Supporting 100+ students as Graduate Course Assistant at NYU</p>
                     </div>
                   </div>
                 </CardContent>
