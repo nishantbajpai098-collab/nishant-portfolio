@@ -127,29 +127,31 @@ export const caseStudies = [
   },
   {
     id: 4,
-    title: "Affinity Express Creative Automation",
-    subtitle: "Scaling Creative Production",
+    title: "Home Delivery Healthcare Portal",
+    subtitle: "Pharmacy Home Delivery Service",
     role: "UI/UX Design Engineer",
     duration: "10 months",
     team: "6 members",
     year: "2022",
-    tags: ["Creative Tools", "Automation", "Enterprise"],
-    challenge: "Manual ad creation processes lacked scalability and consistency.",
+    tags: ["Healthcare", "E-commerce", "Patient Portal"],
+    challenge: "Patients needed a seamless way to access home delivery pharmacy services with clear onboarding and service information.",
     process: [
-      "Designed streamlined creative workflows",
-      "Built automated template systems",
-      "Integrated QA feedback mechanisms",
-      "Created design system for consistency"
+      "Designed welcoming splash pages for new pharmacy services",
+      "Created clear service introduction and feature explanations",
+      "Developed user-friendly onboarding flows for home delivery setup",
+      "Built responsive layouts optimized for patient accessibility"
     ],
     impact: {
       metrics: [
-        "300% increase in production speed",
-        "25% reduction in design errors",
-        "80% decrease in revision cycles",
-        "60% improvement in brand consistency"
+        "85% successful service adoption rate",
+        "40% reduction in onboarding support calls",
+        "60% increase in patient satisfaction scores",
+        "75% improvement in service understanding"
       ]
     },
-    images: [],
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/4vfpmcuj_SP65%20_%2061855%20-%20White%20Label%20_%20Liviniti%20_%20Splash%20Page-Coming%20Soon.png"
+    ],
     featured: false
   },
   {
