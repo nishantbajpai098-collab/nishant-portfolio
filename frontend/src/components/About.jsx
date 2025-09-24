@@ -28,14 +28,14 @@ const About = () => {
             {/* Bio Section */}
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-semibold text-white mb-4">
+                <h3 className="text-2xl font-semibold text-gray-900 mb-4">
                   My Journey
                 </h3>
-                <p className="text-gray-300 text-lg leading-relaxed mb-6">
+                <p className="text-gray-600 text-lg leading-relaxed mb-6">
                   {personalInfo.bio}
                 </p>
-                <p className="text-gray-300 text-lg leading-relaxed">
-                  My experience spans <span className="font-semibold text-blue-400">
+                <p className="text-gray-600 text-lg leading-relaxed">
+                  My experience spans <span className="font-semibold text-blue-600">
                   U.S. healthcare clients (WellView, Davita, HealthDyne)</span>, where I've 
                   improved sprint delivery efficiency by 30% and achieved 95% client satisfaction 
                   through user-centered design approaches and stakeholder collaboration.
