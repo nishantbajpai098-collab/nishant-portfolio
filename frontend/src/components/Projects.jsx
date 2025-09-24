@@ -43,7 +43,7 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-20 bg-gray-800 relative overflow-hidden">
+    <section id="projects" className="py-20 bg-white relative overflow-hidden">
       {/* Modern Background Pattern */}
       <div className="absolute inset-0">
         <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
