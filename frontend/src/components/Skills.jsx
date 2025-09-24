@@ -159,13 +159,13 @@ const Skills = () => {
 
             <Card className="text-center p-6 hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
-                <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
                   <BarChart3 className="text-white" size={28} />
                 </div>
-                <h4 className="text-2xl font-bold text-gray-900 mb-2">300%</h4>
-                <p className="text-gray-600 font-medium">Efficiency Improvement</p>
+                <h4 className="text-2xl font-bold text-gray-900 mb-2">65%</h4>
+                <p className="text-gray-600 font-medium">Avg. Conversion Improvement</p>
                 <p className="text-sm text-gray-500 mt-2">
-                  Creative automation platform
+                  E-commerce and service platforms
                 </p>
               </CardContent>
             </Card>
