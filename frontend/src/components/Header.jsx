@@ -78,7 +78,7 @@ const Header = () => {
             <Button 
               variant="outline" 
               onClick={downloadResume}
-              className="flex items-center space-x-2 hover:bg-gray-800 hover:border-blue-400 border-gray-600 text-gray-300 hover:text-white transition-all duration-300 transform hover:scale-105 hover-glow"
+              className="flex items-center space-x-2 hover:bg-blue-50 hover:border-blue-300 transition-all duration-300 transform hover:scale-105 hover-glow"
             >
               <Download size={16} className="animate-bounce-slow" />
               <span>Resume</span>
