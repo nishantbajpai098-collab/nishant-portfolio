@@ -15,11 +15,11 @@ const About = () => {
           
           {/* Section Header */}
           <div className="text-center mb-16 animate-fade-in-up">
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 animate-fade-in-left">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 animate-fade-in-left">
               About Me
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto animate-fade-in-right animation-delay-200">
-              Future-ready Product Designer at the intersection of design, technology, and business strategy
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto animate-fade-in-right animation-delay-200">
+              Accomplished UX Strategy & Product Design Leader with proven track record of improving user experiences
             </p>
           </div>
 
