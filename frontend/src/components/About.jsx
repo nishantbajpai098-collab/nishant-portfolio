@@ -2,7 +2,7 @@ import React from 'react';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { GraduationCap, MapPin, Mail, Award } from 'lucide-react';
-import { personalInfo, certifications } from '../data/mock';
+import { personalInfo, achievements, workExperience, education } from '../data/mock';
 
 const About = () => {
   return (
