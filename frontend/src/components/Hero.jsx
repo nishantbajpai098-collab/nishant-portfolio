@@ -30,8 +30,20 @@ const Hero = () => {
       <div className="container mx-auto px-6 py-16 relative z-10">
         <div className="max-w-5xl mx-auto text-center">
           
+          {/* Logo Integration */}
+          <div className="flex justify-center mb-8">
+            <div className="relative">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/zhjeqgf9_LOgo.svg" 
+                alt="Nishant Vajpai Logo" 
+                className="h-24 w-24 drop-shadow-2xl hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute -inset-4 bg-gradient-to-r from-blue-600/20 to-cyan-600/20 rounded-full blur-xl"></div>
+            </div>
+          </div>
+
           {/* Status Badge */}
-          <Badge variant="outline" className="mb-6 text-sm font-medium bg-white/80 backdrop-blur-sm">
+          <Badge variant="outline" className="mb-6 text-sm font-medium bg-white/90 backdrop-blur-md border-blue-200 shadow-lg">
             🎓 Currently pursuing M.S. at NYU Tandon • Available for opportunities
           </Badge>
 
