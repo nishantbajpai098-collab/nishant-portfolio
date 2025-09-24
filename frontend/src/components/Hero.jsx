@@ -41,7 +41,7 @@ const Hero = () => {
           </div>
 
           {/* Status Badge */}
-          <Badge variant="outline" className="mb-6 text-sm font-medium bg-white/90 backdrop-blur-md border-blue-200 shadow-lg">
+          <Badge variant="outline" className="mb-6 text-sm font-medium bg-white/90 backdrop-blur-md border-blue-200 shadow-lg animate-fade-in-up hover-glow transition-all duration-300">
             🎓 Currently pursuing M.S. at NYU Tandon • Available for opportunities
           </Badge>
 
