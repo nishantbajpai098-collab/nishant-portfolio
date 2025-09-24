@@ -99,16 +99,16 @@ const Hero = () => {
             <Button 
               onClick={scrollToProjects}
               size="lg" 
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold px-8 py-3 text-lg"
+              className="group bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 hover:from-blue-700 hover:via-indigo-700 hover:to-cyan-700 text-white font-semibold px-8 py-3 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1"
             >
               View My Work
-              <ArrowDown className="ml-2" size={20} />
+              <ArrowDown className="ml-2 group-hover:animate-bounce" size={20} />
             </Button>
             <Button 
               onClick={scrollToContact}
               variant="outline" 
               size="lg"
-              className="border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600 font-semibold px-8 py-3 text-lg"
+              className="border-2 border-blue-200 bg-white/80 backdrop-blur-md hover:border-blue-500 hover:text-blue-600 hover:bg-blue-50 font-semibold px-8 py-3 text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
             >
               Let's Collaborate
             </Button>
