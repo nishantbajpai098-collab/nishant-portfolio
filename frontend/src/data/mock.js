@@ -11,8 +11,8 @@ export const personalInfo = {
   orcid: "0009-0001-9078-5336",
   bio: "Product Designer shaping digital experiences at the intersection of design, technology, and strategy. Currently pursuing M.S. in Management of Technology at NYU Tandon, where I blend business leadership, technology innovation, and design thinking to create user-centric solutions across healthcare, enterprise, and digital platforms.",
   yearsExperience: "6+",
-  projectsCompleted: "35+",
-  clientsSatisfied: "25+"
+  projectsCompleted: "40+",
+  clientsSatisfied: "30+"
 };
 
 export const skills = {
