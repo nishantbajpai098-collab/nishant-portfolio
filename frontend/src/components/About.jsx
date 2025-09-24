@@ -87,8 +87,36 @@ const About = () => {
             {/* Right Column - Certifications & Achievements */}
             <div className="space-y-8">
               
+              {/* NYU MOT Program Highlight */}
+              <Card className="bg-gradient-to-br from-blue-50 to-cyan-50 border-2 border-blue-100">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
+                    <GraduationCap className="text-blue-600 mr-2" size={20} />
+                    NYU Management of Technology
+                  </h3>
+                  <div className="space-y-3">
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Product Management & Digital Innovation focus</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-indigo-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">UX Strategy & Agile Leadership methodologies</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Data Analytics & Emerging Technologies</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-blue-600 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Bridging technology innovation with business strategy</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
               {/* Key Achievements */}
-              <Card className="bg-gradient-to-br from-blue-50 to-purple-50 border-0">
+              <Card className="bg-gradient-to-br from-gray-50 to-blue-50 border-0">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
                     <Award className="text-blue-600 mr-2" size={20} />
@@ -100,7 +128,7 @@ const About = () => {
                       <p className="text-gray-700">Led design strategy for healthcare platforms serving 100,000+ users</p>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-purple-500 rounded-full mt-2"></div>
+                      <div className="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
                       <p className="text-gray-700">Reduced onboarding time by 30% through UX optimization</p>
                     </div>
                     <div className="flex items-start space-x-3">
@@ -108,8 +136,8 @@ const About = () => {
                       <p className="text-gray-700">Co-authored research published in Marketing Education Review</p>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
-                      <p className="text-gray-700">Increased production speed by 300% through design automation</p>
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Designed award-winning e-commerce and real estate platforms</p>
                     </div>
                   </div>
                 </CardContent>
