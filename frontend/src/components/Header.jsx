@@ -43,31 +43,31 @@ const Header = () => {
           <nav className="hidden md:flex items-center space-x-8">
             <button 
               onClick={() => scrollToSection('about')}
-              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-100"
             >
               About
             </button>
             <button 
               onClick={() => scrollToSection('projects')}
-              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-200"
             >
               Projects
             </button>
             <button 
               onClick={() => scrollToSection('skills')}
-              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-300"
             >
               Skills
             </button>
             <button 
               onClick={() => scrollToSection('publications')}
-              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-400"
             >
               Research
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+              className="text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium transform hover:scale-105 animate-fade-in-up animation-delay-500"
             >
               Contact
             </button>
