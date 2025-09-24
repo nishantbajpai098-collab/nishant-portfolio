@@ -31,12 +31,16 @@ const About = () => {
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
                   {personalInfo.bio}
                 </p>
+                <p className="text-gray-600 text-lg leading-relaxed mb-6">
+                  The M.S. in Management of Technology at NYU Tandon blends business leadership, 
+                  technology innovation, and design thinking - preparing me to bridge technology and 
+                  management as both a designer and strategist.
+                </p>
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  My background includes collaborating with major U.S. healthcare organizations, 
-                  designing <span className="font-semibold text-blue-600">hospital management systems, 
-                  patient communication platforms, and pharmacy portals</span>, 
-                  driving adoption through design excellence, and co-authoring academic research on 
-                  marketing, AI, and consumer behavior.
+                  My background includes designing <span className="font-semibold text-blue-600">
+                  hospital management systems, patient communication platforms, e-commerce solutions, 
+                  and workflow automation tools</span>, while contributing to academic research on 
+                  AI applications, marketing education, and digital transformation.
                 </p>
               </div>
 
