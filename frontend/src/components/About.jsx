@@ -32,8 +32,9 @@ const About = () => {
                   {personalInfo.bio}
                 </p>
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  My background includes collaborating with major U.S. healthcare clients like 
-                  <span className="font-semibold text-blue-600"> WellDyne, DaVita, and OrchestraRx</span>, 
+                  My background includes collaborating with major U.S. healthcare organizations, 
+                  designing <span className="font-semibold text-blue-600">hospital management systems, 
+                  patient communication platforms, and pharmacy portals</span>, 
                   driving adoption through design excellence, and co-authoring academic research on 
                   marketing, AI, and consumer behavior.
                 </p>
