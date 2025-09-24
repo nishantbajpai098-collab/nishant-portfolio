@@ -34,7 +34,7 @@ const Header = () => {
             <div className="h-10 w-10 bg-gradient-to-br from-blue-600 to-cyan-600 rounded-lg flex items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 hover:rotate-3 animate-float">
               <span className="text-white font-bold text-lg">NV</span>
             </div>
-            <div className="font-bold text-2xl bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            <div className="font-bold text-2xl bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
               Nishant Vajpai
             </div>
           </div>
