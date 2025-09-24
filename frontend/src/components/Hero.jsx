@@ -77,18 +77,18 @@ const Hero = () => {
           {/* Stats */}
           <div className="flex flex-wrap justify-center items-center gap-8 mb-10">
             <div className="text-center animate-fade-in-up animation-delay-400 hover-lift">
-              <div className="text-3xl font-bold text-blue-400 animate-pulse">{personalInfo.yearsExperience}</div>
-              <div className="text-sm font-medium text-gray-400">Years Experience</div>
+              <div className="text-3xl font-bold text-blue-600 animate-pulse">{personalInfo.yearsExperience}</div>
+              <div className="text-sm font-medium text-gray-600">Years Experience</div>
             </div>
-            <div className="w-px h-12 bg-gray-600 hidden sm:block"></div>
+            <div className="w-px h-12 bg-gray-300 hidden sm:block"></div>
             <div className="text-center animate-fade-in-up animation-delay-500 hover-lift">
-              <div className="text-3xl font-bold text-purple-400 animate-pulse">{personalInfo.projectsCompleted}</div>
-              <div className="text-sm font-medium text-gray-400">Projects Completed</div>
+              <div className="text-3xl font-bold text-purple-600 animate-pulse">{personalInfo.projectsCompleted}</div>
+              <div className="text-sm font-medium text-gray-600">Projects Completed</div>
             </div>
-            <div className="w-px h-12 bg-gray-600 hidden sm:block"></div>
+            <div className="w-px h-12 bg-gray-300 hidden sm:block"></div>
             <div className="text-center animate-fade-in-up animation-delay-600 hover-lift">
-              <div className="text-3xl font-bold text-cyan-400 animate-pulse">{personalInfo.clientsSatisfied}</div>
-              <div className="text-sm font-medium text-gray-400">Clients Satisfied</div>
+              <div className="text-3xl font-bold text-indigo-600 animate-pulse">{personalInfo.clientsSatisfied}</div>
+              <div className="text-sm font-medium text-gray-600">Clients Satisfied</div>
             </div>
           </div>
 
