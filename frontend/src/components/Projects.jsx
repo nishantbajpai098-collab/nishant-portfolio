@@ -122,18 +122,24 @@ const Projects = () => {
                       
                       {/* Header */}
                       <div className="mb-6">
-                        <div className="flex items-center space-x-2 mb-3">
-                          <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
-                            {study.role}
-                          </Badge>
-                          <Badge variant="outline" className="text-gray-600">
-                            {study.year}
-                          </Badge>
-                          {study.featured && (
-                            <Badge className="bg-gradient-to-r from-purple-500 to-pink-500 text-white">
-                              Featured
+                        <div className="flex items-center justify-between mb-3">
+                          <div className="flex items-center space-x-2">
+                            <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                              {study.role}
                             </Badge>
-                          )}
+                            <Badge variant="outline" className="text-gray-600">
+                              {study.year}
+                            </Badge>
+                            {study.featured && (
+                              <Badge className="bg-gradient-to-r from-purple-500 to-pink-500 text-white">
+                                Featured
+                              </Badge>
+                            )}
+                          </div>
+                          {/* Project Number Badge */}
+                          <div className="w-8 h-8 bg-gradient-to-br from-gray-100 to-gray-200 rounded-full flex items-center justify-center">
+                            <span className="text-xs font-bold text-gray-600">#{study.id}</span>
+                          </div>
                         </div>
                         
                         <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-cyan-600 group-hover:bg-clip-text transition-all duration-300">
@@ -143,39 +149,66 @@ const Projects = () => {
                           {study.subtitle}
                         </p>
                         
-                        {/* Meta Info */}
-                        <div className="flex flex-wrap gap-4 text-sm text-gray-500 mb-4">
-                          <div className="flex items-center space-x-1">
-                            <Calendar size={14} />
-                            <span>{study.duration}</span>
-                          </div>
-                          <div className="flex items-center space-x-1">
-                            <Users size={14} />
-                            <span>{study.team}</span>
+                        {/* Enhanced Meta Info */}
+                        <div className="bg-gradient-to-r from-blue-50 to-cyan-50 rounded-lg p-4 mb-4">
+                          <div className="grid grid-cols-2 gap-4 text-sm">
+                            <div className="flex items-center space-x-2">
+                              <Calendar size={16} className="text-blue-500" />
+                              <div>
+                                <span className="text-gray-500">Duration</span>
+                                <p className="font-medium text-gray-900">{study.duration}</p>
+                              </div>
+                            </div>
+                            <div className="flex items-center space-x-2">
+                              <Users size={16} className="text-blue-500" />
+                              <div>
+                                <span className="text-gray-500">Team Size</span>
+                                <p className="font-medium text-gray-900">{study.team}</p>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
 
-                      {/* Challenge & Impact */}
-                      <div className="flex-grow space-y-4">
-                        <div>
-                          <h4 className="font-semibold text-gray-900 mb-2">Challenge</h4>
-                          <p className="text-gray-600 leading-relaxed">
+                      {/* Challenge & Process Overview */}
+                      <div className="flex-grow space-y-6">
+                        <div className="bg-white border-l-4 border-l-orange-400 p-4 rounded-r-lg">
+                          <h4 className="font-semibold text-gray-900 mb-2 flex items-center">
+                            <div className="w-2 h-2 bg-orange-400 rounded-full mr-2"></div>
+                            Challenge
+                          </h4>
+                          <p className="text-gray-600 leading-relaxed text-sm">
                             {study.challenge}
                           </p>
                         </div>
                         
+                        {/* Process Highlights */}
+                        <div className="bg-gradient-to-r from-green-50 to-emerald-50 p-4 rounded-lg">
+                          <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
+                            <div className="w-2 h-2 bg-green-500 rounded-full mr-2"></div>
+                            Process Highlights
+                          </h4>
+                          <div className="space-y-2">
+                            {study.process.slice(0, 2).map((step, stepIndex) => (
+                              <div key={stepIndex} className="flex items-start space-x-2">
+                                <div className="w-1 h-1 bg-green-400 rounded-full mt-2 flex-shrink-0"></div>
+                                <span className="text-xs text-gray-600 leading-relaxed">{step}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                        
                         {study.impact.metrics.length > 0 && (
-                          <div>
+                          <div className="bg-gradient-to-r from-yellow-50 to-amber-50 p-4 rounded-lg">
                             <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
                               <Trophy size={16} className="mr-2 text-yellow-500" />
                               Key Results
                             </h4>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                              {study.impact.metrics.slice(0, 4).map((metric, metricIndex) => (
-                                <div key={metricIndex} className="flex items-start space-x-2">
-                                  <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
-                                  <span className="text-sm text-gray-600">{metric}</span>
+                            <div className="grid grid-cols-1 gap-2">
+                              {study.impact.metrics.slice(0, 2).map((metric, metricIndex) => (
+                                <div key={metricIndex} className="flex items-center space-x-2 bg-white/60 rounded px-2 py-1">
+                                  <div className="w-2 h-2 bg-green-500 rounded-full flex-shrink-0"></div>
+                                  <span className="text-xs font-medium text-gray-700">{metric}</span>
                                 </div>
                               ))}
                             </div>
@@ -187,7 +220,7 @@ const Projects = () => {
                       <div className="mt-6 space-y-4">
                         <div className="flex flex-wrap gap-2">
                           {study.tags.map((tag, tagIndex) => (
-                            <Badge key={tagIndex} variant="secondary" className="text-xs">
+                            <Badge key={tagIndex} variant="secondary" className="text-xs bg-gray-100 hover:bg-blue-100 transition-colors">
                               {tag}
                             </Badge>
                           ))}
@@ -197,7 +230,7 @@ const Projects = () => {
                           onClick={() => viewCaseStudy(study.id)}
                           className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white group/btn shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                         >
-                          View Case Study
+                          View Full Case Study
                           <ArrowRight size={16} className="ml-2 group-hover/btn:translate-x-2 transition-transform duration-300" />
                         </Button>
                       </div>
