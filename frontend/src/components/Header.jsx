@@ -1,0 +1,153 @@
+import React, { useState } from 'react';
+import { Button } from './ui/button';
+import { Menu, X, Download, Mail } from 'lucide-react';
+
+const Header = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+    setIsMenuOpen(false);
+  };
+
+  const downloadResume = () => {
+    // Mock download functionality
+    console.log('Downloading resume...');
+    alert('Resume download functionality will be implemented in backend integration');
+  };
+
+  return (
+    <header className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
+      <div className="container mx-auto px-6 py-4">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <div className="font-bold text-2xl text-gray-900">
+            Nishant Vajpai
+          </div>
+
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center space-x-8">
+            <button 
+              onClick={() => scrollToSection('about')}
+              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+            >
+              About
+            </button>
+            <button 
+              onClick={() => scrollToSection('projects')}
+              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+            >
+              Projects
+            </button>
+            <button 
+              onClick={() => scrollToSection('skills')}
+              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+            >
+              Skills
+            </button>
+            <button 
+              onClick={() => scrollToSection('publications')}
+              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+            >
+              Research
+            </button>
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="text-gray-700 hover:text-blue-600 transition-colors font-medium"
+            >
+              Contact
+            </button>
+          </nav>
+
+          {/* Desktop CTA Buttons */}
+          <div className="hidden md:flex items-center space-x-4">
+            <Button 
+              variant="outline" 
+              onClick={downloadResume}
+              className="flex items-center space-x-2"
+            >
+              <Download size={16} />
+              <span>Resume</span>
+            </Button>
+            <Button 
+              onClick={() => scrollToSection('contact')}
+              className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-700"
+            >
+              <Mail size={16} />
+              <span>Let's Talk</span>
+            </Button>
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button
+            className="md:hidden p-2"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
+
+        {/* Mobile Navigation */}
+        {isMenuOpen && (
+          <div className="md:hidden mt-4 py-4 border-t border-gray-100">
+            <nav className="flex flex-col space-y-4">
+              <button 
+                onClick={() => scrollToSection('about')}
+                className="text-left text-gray-700 hover:text-blue-600 transition-colors font-medium py-2"
+              >
+                About
+              </button>
+              <button 
+                onClick={() => scrollToSection('projects')}
+                className="text-left text-gray-700 hover:text-blue-600 transition-colors font-medium py-2"
+              >
+                Projects
+              </button>
+              <button 
+                onClick={() => scrollToSection('skills')}
+                className="text-left text-gray-700 hover:text-blue-600 transition-colors font-medium py-2"
+              >
+                Skills
+              </button>
+              <button 
+                onClick={() => scrollToSection('publications')}
+                className="text-left text-gray-700 hover:text-blue-600 transition-colors font-medium py-2"
+              >
+                Research
+              </button>
+              <button 
+                onClick={() => scrollToSection('contact')}
+                className="text-left text-gray-700 hover:text-blue-600 transition-colors font-medium py-2"
+              >
+                Contact
+              </button>
+              
+              <div className="flex flex-col space-y-3 pt-4 border-t border-gray-100">
+                <Button 
+                  variant="outline" 
+                  onClick={downloadResume}
+                  className="flex items-center justify-center space-x-2"
+                >
+                  <Download size={16} />
+                  <span>Download Resume</span>
+                </Button>
+                <Button 
+                  onClick={() => scrollToSection('contact')}
+                  className="flex items-center justify-center space-x-2 bg-blue-600 hover:bg-blue-700"
+                >
+                  <Mail size={16} />
+                  <span>Let's Talk</span>
+                </Button>
+              </div>
+            </nav>
+          </div>
+        )}
+      </div>
+    </header>
+  );
+};
+
+export default Header;

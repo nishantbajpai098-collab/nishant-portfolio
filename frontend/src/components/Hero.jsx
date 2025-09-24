@@ -1,0 +1,127 @@
+import React from 'react';
+import { Button } from './ui/button';
+import { Badge } from './ui/badge';
+import { ArrowDown, Linkedin, ExternalLink, BookOpen } from 'lucide-react';
+import { personalInfo } from '../data/mock';
+
+const Hero = () => {
+  const scrollToProjects = () => {
+    const element = document.getElementById('projects');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const scrollToContact = () => {
+    const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 pt-20">
+      <div className="container mx-auto px-6 py-16">
+        <div className="max-w-5xl mx-auto text-center">
+          
+          {/* Status Badge */}
+          <Badge variant="outline" className="mb-6 text-sm font-medium bg-white/80 backdrop-blur-sm">
+            🎓 Currently pursuing M.S. at NYU Tandon • Available for opportunities
+          </Badge>
+
+          {/* Main Heading */}
+          <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+            <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+              UX Designer
+            </span>
+            <br />
+            <span className="text-gray-800">
+              & Product Strategist
+            </span>
+          </h1>
+
+          {/* Subtitle */}
+          <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto leading-relaxed">
+            Bridging design thinking, product management, and research to create 
+            <span className="font-semibold text-gray-800"> user-centric solutions</span> across 
+            healthcare, enterprise, and creative automation platforms.
+          </p>
+
+          {/* Stats */}
+          <div className="flex flex-wrap justify-center items-center gap-8 mb-10">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-blue-600">{personalInfo.yearsExperience}</div>
+              <div className="text-sm font-medium text-gray-600">Years Experience</div>
+            </div>
+            <div className="w-px h-12 bg-gray-300 hidden sm:block"></div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-purple-600">{personalInfo.projectsCompleted}</div>
+              <div className="text-sm font-medium text-gray-600">Projects Completed</div>
+            </div>
+            <div className="w-px h-12 bg-gray-300 hidden sm:block"></div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-indigo-600">{personalInfo.clientsSatisfied}</div>
+              <div className="text-sm font-medium text-gray-600">Clients Satisfied</div>
+            </div>
+          </div>
+
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+            <Button 
+              onClick={scrollToProjects}
+              size="lg" 
+              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold px-8 py-3 text-lg"
+            >
+              View My Work
+              <ArrowDown className="ml-2" size={20} />
+            </Button>
+            <Button 
+              onClick={scrollToContact}
+              variant="outline" 
+              size="lg"
+              className="border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600 font-semibold px-8 py-3 text-lg"
+            >
+              Let's Collaborate
+            </Button>
+          </div>
+
+          {/* Quick Links */}
+          <div className="flex flex-wrap justify-center gap-6 text-sm">
+            <a 
+              href={`https://${personalInfo.linkedin}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center space-x-2 text-gray-600 hover:text-blue-600 transition-colors"
+            >
+              <Linkedin size={16} />
+              <span>LinkedIn</span>
+              <ExternalLink size={12} />
+            </a>
+            <a 
+              href={`https://${personalInfo.behance}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center space-x-2 text-gray-600 hover:text-purple-600 transition-colors"
+            >
+              <ExternalLink size={16} />
+              <span>Behance</span>
+              <ExternalLink size={12} />
+            </a>
+            <a 
+              href={`https://orcid.org/${personalInfo.orcid}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center space-x-2 text-gray-600 hover:text-green-600 transition-colors"
+            >
+              <BookOpen size={16} />
+              <span>ORCID</span>
+              <ExternalLink size={12} />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

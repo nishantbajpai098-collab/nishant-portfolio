@@ -1,0 +1,237 @@
+// Mock data for Nishant Vajpai's UX/Product Designer Portfolio
+
+export const personalInfo = {
+  name: "Nishant Vajpai",
+  title: "UX/Product Designer & Product Strategist",
+  location: "New York, NY",
+  education: "M.S. Management of Technology, NYU Tandon (2026)",
+  email: "nv2421@nyu.edu",
+  linkedin: "linkedin.com/in/nishant-vajpai-719511191",
+  behance: "behance.net/nishantbajpai",
+  orcid: "0009-0001-9078-5336",
+  bio: "UX/Product Designer with 6+ years of experience leading design and strategy across healthcare, enterprise, and creative automation platforms. Currently pursuing Master's at NYU, bridging design thinking, product management, and research to create user-centric solutions.",
+  yearsExperience: "6+",
+  projectsCompleted: "25+",
+  clientsSatisfied: "15+"
+};
+
+export const skills = {
+  design: [
+    "User Research", "Wireframing", "Prototyping", "Usability Testing", 
+    "UI/UX Design", "Design Systems", "Information Architecture"
+  ],
+  strategy: [
+    "Product Roadmaps", "Agile Project Management", "Design Thinking",
+    "Product Strategy", "Stakeholder Management", "Cross-functional Leadership"
+  ],
+  tools: [
+    "Figma", "Adobe XD", "Zeplin", "Jira", "Azure DevOps", 
+    "Tableau", "Google Analytics", "Power BI", "Miro", "Sketch"
+  ],
+  technical: [
+    "HTML/CSS", "JavaScript", "React", "Design Systems", 
+    "API Integration", "Data Visualization", "A/B Testing"
+  ]
+};
+
+export const caseStudies = [
+  {
+    id: 1,
+    title: "WellDyne Health Pharma Portal",
+    subtitle: "Streamlining Pharmacy Operations",
+    role: "UX Strategy Lead",
+    duration: "8 months",
+    team: "5 members",
+    year: "2023",
+    tags: ["Healthcare", "Enterprise", "Dashboard Design"],
+    challenge: "Outdated workflows slowed pharmacy operations and reduced user adoption.",
+    process: [
+      "Conducted comprehensive usability testing with 25+ pharmacy staff",
+      "Mapped detailed user journeys across 6 key workflows",
+      "Redesigned dashboards and navigation in Figma",
+      "Collaborated with engineering through Jira sprints"
+    ],
+    impact: {
+      metrics: [
+        "30% reduction in onboarding time",
+        "45% improvement in task completion rate",
+        "25% increase in user adoption",
+        "60% reduction in support tickets"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/6sbfg0b9_A-Add%20Patient.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/vi57jau7_B-Appointments%20-%20Physicians.png"
+    ],
+    featured: true
+  },
+  {
+    id: 2,
+    title: "DaVita Healthcare Platform",
+    subtitle: "Unified Patient Experience",
+    role: "Product Designer",
+    duration: "6 months", 
+    team: "8 members",
+    year: "2023",
+    tags: ["Healthcare", "Patient Portal", "Mobile Design"],
+    challenge: "Fragmented user experience for patients and staff across multiple touchpoints.",
+    process: [
+      "Interviewed 40+ end-users (patients and staff)",
+      "Created unified design system",
+      "Prototyped cross-device experiences",
+      "Aligned design standards with engineering teams"
+    ],
+    impact: {
+      metrics: [
+        "40% improvement in user satisfaction scores",
+        "35% reduction in task completion time", 
+        "Achieved 95% cross-device consistency",
+        "50% decrease in user errors"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/2xl205ma_D-Dashboard.png",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/2z3uz4vy_Dav%20_%20%2849599%29_%201st%20page.png"
+    ],
+    featured: true
+  },
+  {
+    id: 3,
+    title: "Orchestra Rx Platform",
+    subtitle: "Pharmaceutical Workflow Optimization",
+    role: "UX Designer",
+    duration: "4 months",
+    team: "4 members", 
+    year: "2022",
+    tags: ["Pharma", "Enterprise", "Workflow"],
+    challenge: "Complex interface created adoption barriers for pharmaceutical clients.",
+    process: [
+      "Created detailed wireframes for 12 key screens",
+      "Built interactive prototypes for stakeholder review",
+      "Iterative feedback loops with 15+ stakeholders",
+      "Redesigned information architecture"
+    ],
+    impact: {
+      metrics: [
+        "55% increase in user satisfaction",
+        "40% faster client onboarding",
+        "25% reduction in training time",
+        "90% positive stakeholder feedback"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/9bwt559s_C-Before.png"
+    ],
+    featured: false
+  },
+  {
+    id: 4,
+    title: "Affinity Express Creative Automation",
+    subtitle: "Scaling Creative Production",
+    role: "UI/UX Design Engineer",
+    duration: "10 months",
+    team: "6 members",
+    year: "2022",
+    tags: ["Creative Tools", "Automation", "Enterprise"],
+    challenge: "Manual ad creation processes lacked scalability and consistency.",
+    process: [
+      "Designed streamlined creative workflows",
+      "Built automated template systems",
+      "Integrated QA feedback mechanisms",
+      "Created design system for consistency"
+    ],
+    impact: {
+      metrics: [
+        "300% increase in production speed",
+        "25% reduction in design errors",
+        "80% decrease in revision cycles",
+        "60% improvement in brand consistency"
+      ]
+    },
+    images: [],
+    featured: false
+  },
+  {
+    id: 5,
+    title: "Apple Reminders Redesign",
+    subtitle: "Concept Project",
+    role: "UX Designer",
+    duration: "2 months",
+    team: "Personal Project",
+    year: "2024",
+    tags: ["Mobile App", "iOS", "Productivity"],
+    challenge: "Enhance Apple Reminders with smart features and collaborative capabilities.",
+    process: [
+      "Analyzed existing user flows and pain points",
+      "Designed smart tagging and categorization",
+      "Added progress visualization features",
+      "Integrated collaborative sharing options"
+    ],
+    impact: {
+      metrics: [
+        "Conceptual 40% improvement in task management",
+        "Enhanced user engagement through gamification",
+        "Streamlined family/team collaboration",
+        "Modern, accessible interface design"
+      ]
+    },
+    images: [],
+    featured: false
+  }
+];
+
+export const testimonials = [
+  {
+    name: "Sarah Chen",
+    role: "Product Manager, WellDyne",
+    company: "WellDyne Health",
+    content: "Nishant's strategic approach to UX transformed our pharmacy portal. His ability to translate complex healthcare workflows into intuitive designs was exceptional.",
+    rating: 5
+  },
+  {
+    name: "Michael Rodriguez", 
+    role: "Engineering Lead",
+    company: "DaVita",
+    content: "Working with Nishant was a game-changer. He bridged the gap between design and engineering seamlessly, delivering solutions that actually work in the real world.",
+    rating: 5
+  },
+  {
+    name: "Dr. Jennifer Walsh",
+    role: "Clinical Director",
+    company: "Orchestra Rx",
+    content: "Nishant understood our complex pharmaceutical workflows and created designs that our staff actually enjoy using. The improvement in efficiency has been remarkable.",
+    rating: 5
+  }
+];
+
+export const publications = [
+  {
+    title: "Advancing Career Readiness in Marketing Education",
+    journal: "Marketing Education Review",
+    year: "2025",
+    status: "Co-author",
+    link: "#"
+  },
+  {
+    title: "Marketing & Consumer Behaviour in Transitional Vietnam", 
+    journal: "JABES",
+    year: "2024",
+    status: "Co-author",
+    link: "#"
+  },
+  {
+    title: "AI in Marketing & Higher Education",
+    journal: "Working Paper",
+    year: "2024",
+    status: "In Progress",
+    link: "#"
+  }
+];
+
+export const certifications = [
+  "J2EE Certification",
+  "UX Design & Development",
+  "Machine Learning Foundation",
+  "Agile Project Management",
+  "Google Analytics Certified"
+];

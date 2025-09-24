@@ -1,0 +1,221 @@
+import React, { useState } from 'react';
+import { Card, CardContent } from './ui/card';
+import { Badge } from './ui/badge';
+import { Button } from './ui/button';
+import { 
+  ExternalLink, 
+  Users, 
+  Calendar, 
+  Trophy, 
+  ArrowRight,
+  Filter,
+  ChevronDown
+} from 'lucide-react';
+import { caseStudies } from '../data/mock';
+
+const Projects = () => {
+  const [selectedFilter, setSelectedFilter] = useState('all');
+  const [showFilters, setShowFilters] = useState(false);
+
+  // Get unique tags for filtering
+  const allTags = [...new Set(caseStudies.flatMap(study => study.tags))];
+  const filters = ['all', ...allTags];
+
+  const filteredStudies = selectedFilter === 'all' 
+    ? caseStudies 
+    : caseStudies.filter(study => study.tags.includes(selectedFilter));
+
+  const viewCaseStudy = (id) => {
+    // Mock functionality - will be implemented with routing
+    console.log(`Viewing case study ${id}`);
+    alert(`Case study detail view will be implemented in the next iteration`);
+  };
+
+  return (
+    <section id="projects" className="py-20 bg-gray-50">
+      <div className="container mx-auto px-6">
+        <div className="max-w-7xl mx-auto">
+          
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+              Featured Projects
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Exploring how design strategy and user research create impactful solutions 
+              across healthcare, enterprise, and creative platforms
+            </p>
+          </div>
+
+          {/* Filter Section */}
+          <div className="mb-12">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-lg font-semibold text-gray-900">
+                Filter by Category
+              </h3>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => setShowFilters(!showFilters)}
+                className="md:hidden"
+              >
+                <Filter size={16} className="mr-2" />
+                Filters
+                <ChevronDown size={16} className="ml-2" />
+              </Button>
+            </div>
+            
+            <div className={`flex flex-wrap gap-2 ${showFilters ? 'block' : 'hidden md:flex'}`}>
+              {filters.map((filter) => (
+                <Button
+                  key={filter}
+                  variant={selectedFilter === filter ? "default" : "outline"}
+                  size="sm"
+                  onClick={() => setSelectedFilter(filter)}
+                  className={`capitalize ${
+                    selectedFilter === filter 
+                      ? 'bg-blue-600 text-white' 
+                      : 'hover:border-blue-500 hover:text-blue-600'
+                  }`}
+                >
+                  {filter === 'all' ? 'All Projects' : filter}
+                </Button>
+              ))}
+            </div>
+          </div>
+
+          {/* Projects Grid */}
+          <div className="grid gap-8">
+            {filteredStudies.map((study, index) => (
+              <Card key={study.id} className="overflow-hidden hover:shadow-xl transition-all duration-300 group">
+                <div className={`grid ${study.featured ? 'lg:grid-cols-2' : 'lg:grid-cols-3'} gap-0`}>
+                  
+                  {/* Project Images */}
+                  {study.images.length > 0 && (
+                    <div className={`${study.featured ? 'lg:col-span-1' : 'lg:col-span-1'} bg-gray-100`}>
+                      <div className="grid grid-cols-1 h-full">
+                        {study.images.slice(0, study.featured ? 1 : 1).map((image, imgIndex) => (
+                          <div key={imgIndex} className="relative overflow-hidden h-64 lg:h-full min-h-80">
+                            <img
+                              src={image}
+                              alt={`${study.title} screenshot ${imgIndex + 1}`}
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Project Content */}
+                  <CardContent className={`p-8 ${study.featured ? 'lg:col-span-1' : 'lg:col-span-2'}`}>
+                    <div className="h-full flex flex-col">
+                      
+                      {/* Header */}
+                      <div className="mb-6">
+                        <div className="flex items-center space-x-2 mb-3">
+                          <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                            {study.role}
+                          </Badge>
+                          <Badge variant="outline" className="text-gray-600">
+                            {study.year}
+                          </Badge>
+                          {study.featured && (
+                            <Badge className="bg-gradient-to-r from-purple-500 to-pink-500 text-white">
+                              Featured
+                            </Badge>
+                          )}
+                        </div>
+                        
+                        <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+                          {study.title}
+                        </h3>
+                        <p className="text-lg text-gray-600 font-medium mb-4">
+                          {study.subtitle}
+                        </p>
+                        
+                        {/* Meta Info */}
+                        <div className="flex flex-wrap gap-4 text-sm text-gray-500 mb-4">
+                          <div className="flex items-center space-x-1">
+                            <Calendar size={14} />
+                            <span>{study.duration}</span>
+                          </div>
+                          <div className="flex items-center space-x-1">
+                            <Users size={14} />
+                            <span>{study.team}</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Challenge & Impact */}
+                      <div className="flex-grow space-y-4">
+                        <div>
+                          <h4 className="font-semibold text-gray-900 mb-2">Challenge</h4>
+                          <p className="text-gray-600 leading-relaxed">
+                            {study.challenge}
+                          </p>
+                        </div>
+                        
+                        {study.impact.metrics.length > 0 && (
+                          <div>
+                            <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
+                              <Trophy size={16} className="mr-2 text-yellow-500" />
+                              Key Results
+                            </h4>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                              {study.impact.metrics.slice(0, 4).map((metric, metricIndex) => (
+                                <div key={metricIndex} className="flex items-start space-x-2">
+                                  <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                                  <span className="text-sm text-gray-600">{metric}</span>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Tags & CTA */}
+                      <div className="mt-6 space-y-4">
+                        <div className="flex flex-wrap gap-2">
+                          {study.tags.map((tag, tagIndex) => (
+                            <Badge key={tagIndex} variant="secondary" className="text-xs">
+                              {tag}
+                            </Badge>
+                          ))}
+                        </div>
+                        
+                        <Button 
+                          onClick={() => viewCaseStudy(study.id)}
+                          className="w-full bg-blue-600 hover:bg-blue-700 text-white group/btn"
+                        >
+                          View Case Study
+                          <ArrowRight size={16} className="ml-2 group-hover/btn:translate-x-1 transition-transform" />
+                        </Button>
+                      </div>
+                    </div>
+                  </CardContent>
+                </div>
+              </Card>
+            ))}
+          </div>
+
+          {/* View All Projects CTA */}
+          <div className="text-center mt-12">
+            <Button 
+              variant="outline" 
+              size="lg"
+              onClick={() => alert('All projects view will be implemented in next iteration')}
+              className="border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600"
+            >
+              View All Projects
+              <ExternalLink size={16} className="ml-2" />
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Projects;

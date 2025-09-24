@@ -1,0 +1,157 @@
+import React from 'react';
+import { Card, CardContent } from './ui/card';
+import { Badge } from './ui/badge';
+import { GraduationCap, MapPin, Mail, Award } from 'lucide-react';
+import { personalInfo, certifications } from '../data/mock';
+
+const About = () => {
+  return (
+    <section id="about" className="py-20 bg-white">
+      <div className="container mx-auto px-6">
+        <div className="max-w-6xl mx-auto">
+          
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+              About Me
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Passionate about creating meaningful digital experiences that solve real-world problems
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-start">
+            
+            {/* Bio Section */}
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+                  My Journey
+                </h3>
+                <p className="text-gray-600 text-lg leading-relaxed mb-6">
+                  {personalInfo.bio}
+                </p>
+                <p className="text-gray-600 text-lg leading-relaxed">
+                  My background includes collaborating with major U.S. healthcare clients like 
+                  <span className="font-semibold text-blue-600"> WellDyne, DaVita, and OrchestraRx</span>, 
+                  driving adoption through design excellence, and co-authoring academic research on 
+                  marketing, AI, and consumer behavior.
+                </p>
+              </div>
+
+              {/* Personal Info Cards */}
+              <div className="space-y-4">
+                <Card className="border-l-4 border-l-blue-500">
+                  <CardContent className="p-4">
+                    <div className="flex items-center space-x-3">
+                      <GraduationCap className="text-blue-500" size={20} />
+                      <div>
+                        <div className="font-semibold text-gray-900">Education</div>
+                        <div className="text-gray-600">{personalInfo.education}</div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-l-4 border-l-purple-500">
+                  <CardContent className="p-4">
+                    <div className="flex items-center space-x-3">
+                      <MapPin className="text-purple-500" size={20} />
+                      <div>
+                        <div className="font-semibold text-gray-900">Location</div>
+                        <div className="text-gray-600">{personalInfo.location}</div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-l-4 border-l-green-500">
+                  <CardContent className="p-4">
+                    <div className="flex items-center space-x-3">
+                      <Mail className="text-green-500" size={20} />
+                      <div>
+                        <div className="font-semibold text-gray-900">Contact</div>
+                        <div className="text-gray-600">{personalInfo.email}</div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            {/* Right Column - Certifications & Achievements */}
+            <div className="space-y-8">
+              
+              {/* Key Achievements */}
+              <Card className="bg-gradient-to-br from-blue-50 to-purple-50 border-0">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
+                    <Award className="text-blue-600 mr-2" size={20} />
+                    Key Achievements
+                  </h3>
+                  <div className="space-y-3">
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Led design strategy for healthcare platforms serving 100,000+ users</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-purple-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Reduced onboarding time by 30% through UX optimization</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-indigo-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Co-authored research published in Marketing Education Review</p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                      <p className="text-gray-700">Increased production speed by 300% through design automation</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* Certifications */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">
+                  Certifications & Training
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {certifications.map((cert, index) => (
+                    <Badge 
+                      key={index} 
+                      variant="outline" 
+                      className="px-3 py-1 text-sm border-gray-300 hover:border-blue-500 hover:text-blue-600 transition-colors"
+                    >
+                      {cert}
+                    </Badge>
+                  ))}
+                </div>
+              </div>
+
+              {/* Design Philosophy */}
+              <Card className="border-2 border-dashed border-gray-200">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4">
+                    Design Philosophy
+                  </h3>
+                  <blockquote className="text-gray-600 italic text-lg leading-relaxed">
+                    "Great design is not just about how it looks, but how it works. 
+                    I believe in creating solutions that are not only visually appealing 
+                    but also intuitive, accessible, and genuinely solve user problems."
+                  </blockquote>
+                  <div className="mt-4 text-right">
+                    <cite className="text-sm font-medium text-gray-500">
+                      — Nishant Vajpai
+                    </cite>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;
