@@ -561,6 +561,5 @@ export const certifications = [
   "J2EE Certification",
   "UX Design & Development",
   "Machine Learning Foundation",
-  "Agile Project Management",
-  "Google Analytics Certified"
+  "Agile Project Management"
 ];
