@@ -2,6 +2,20 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Dark Theme Variables */
+:root {
+  --dark-bg-primary: #0a0a0a;
+  --dark-bg-secondary: #111111;
+  --dark-bg-tertiary: #1a1a1a;
+  --dark-bg-card: #1e1e1e;
+  --dark-text-primary: #ffffff;
+  --dark-text-secondary: #a1a1aa;
+  --dark-text-muted: #71717a;
+  --dark-border: #27272a;
+  --dark-accent: #3b82f6;
+  --dark-accent-hover: #2563eb;
+}
+
 /* Custom Animations */
 @keyframes fadeInUp {
   from {
