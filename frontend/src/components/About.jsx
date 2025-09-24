@@ -44,37 +44,37 @@ const About = () => {
 
               {/* Personal Info Cards */}
               <div className="space-y-4">
-                <Card className="border-l-4 border-l-blue-500 animate-fade-in-left animation-delay-300 hover-lift">
+                <Card className="border-l-4 border-l-blue-500 animate-fade-in-left animation-delay-300 hover-lift bg-gray-800 border-gray-700">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <GraduationCap className="text-blue-500 animate-bounce-slow" size={20} />
+                      <GraduationCap className="text-blue-400 animate-bounce-slow" size={20} />
                       <div>
-                        <div className="font-semibold text-gray-900">Education</div>
-                        <div className="text-gray-600">{personalInfo.education}</div>
+                        <div className="font-semibold text-white">Education</div>
+                        <div className="text-gray-300">{personalInfo.education}</div>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
-                <Card className="border-l-4 border-l-purple-500 animate-fade-in-left animation-delay-400 hover-lift">
+                <Card className="border-l-4 border-l-purple-500 animate-fade-in-left animation-delay-400 hover-lift bg-gray-800 border-gray-700">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <MapPin className="text-purple-500 animate-pulse" size={20} />
+                      <MapPin className="text-purple-400 animate-pulse" size={20} />
                       <div>
-                        <div className="font-semibold text-gray-900">Location</div>
-                        <div className="text-gray-600">{personalInfo.location}</div>
+                        <div className="font-semibold text-white">Location</div>
+                        <div className="text-gray-300">{personalInfo.location}</div>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
-                <Card className="border-l-4 border-l-green-500 animate-fade-in-left animation-delay-500 hover-lift">
+                <Card className="border-l-4 border-l-green-500 animate-fade-in-left animation-delay-500 hover-lift bg-gray-800 border-gray-700">
                   <CardContent className="p-4">
                     <div className="flex items-center space-x-3">
-                      <Mail className="text-green-500 animate-float" size={20} />
+                      <Mail className="text-green-400 animate-float" size={20} />
                       <div>
-                        <div className="font-semibold text-gray-900">Contact</div>
-                        <div className="text-gray-600">{personalInfo.email}</div>
+                        <div className="font-semibold text-white">Contact</div>
+                        <div className="text-gray-300">{personalInfo.email}</div>
                       </div>
                     </div>
                   </CardContent>
