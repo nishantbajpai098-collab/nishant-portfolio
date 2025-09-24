@@ -140,7 +140,7 @@ const Header = () => {
                 <Button 
                   variant="outline" 
                   onClick={downloadResume}
-                  className="flex items-center justify-center space-x-2"
+                  className="flex items-center justify-center space-x-2 hover:bg-blue-50 hover:border-blue-300"
                 >
                   <Download size={16} />
                   <span>Download Resume</span>
