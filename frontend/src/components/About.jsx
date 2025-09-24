@@ -141,20 +141,17 @@ const About = () => {
                 </CardContent>
               </Card>
 
-              {/* Certifications */}
+              {/* Key Achievements */}
               <div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">
-                  Certifications & Training
+                <h3 className="text-xl font-semibold text-white mb-4">
+                  Key Achievements
                 </h3>
-                <div className="flex flex-wrap gap-2">
-                  {certifications.map((cert, index) => (
-                    <Badge 
-                      key={index} 
-                      variant="outline" 
-                      className="px-3 py-1 text-sm border-gray-300 hover:border-blue-500 hover:text-blue-600 transition-colors"
-                    >
-                      {cert}
-                    </Badge>
+                <div className="space-y-3">
+                  {achievements.slice(0, 3).map((achievement, index) => (
+                    <div key={index} className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 animate-pulse"></div>
+                      <p className="text-gray-300 text-sm leading-relaxed">{achievement}</p>
+                    </div>
                   ))}
                 </div>
               </div>
