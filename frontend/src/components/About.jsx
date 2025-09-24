@@ -28,22 +28,17 @@ const About = () => {
             {/* Bio Section */}
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+                <h3 className="text-2xl font-semibold text-white mb-4">
                   My Journey
                 </h3>
-                <p className="text-gray-600 text-lg leading-relaxed mb-6">
+                <p className="text-gray-300 text-lg leading-relaxed mb-6">
                   {personalInfo.bio}
                 </p>
-                <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                  The M.S. in Management of Technology at NYU Tandon blends business leadership, 
-                  technology innovation, and design thinking - preparing me to bridge technology and 
-                  management as both a designer and strategist.
-                </p>
-                <p className="text-gray-600 text-lg leading-relaxed">
-                  My background includes designing <span className="font-semibold text-blue-600">
-                  hospital management systems, patient communication platforms, e-commerce solutions, 
-                  and workflow automation tools</span>, while contributing to academic research on 
-                  AI applications, marketing education, and digital transformation.
+                <p className="text-gray-300 text-lg leading-relaxed">
+                  My experience spans <span className="font-semibold text-blue-400">
+                  U.S. healthcare clients (WellView, Davita, HealthDyne)</span>, where I've 
+                  improved sprint delivery efficiency by 30% and achieved 95% client satisfaction 
+                  through user-centered design approaches and stakeholder collaboration.
                 </p>
               </div>
 
