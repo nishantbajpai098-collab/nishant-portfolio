@@ -156,29 +156,89 @@ export const caseStudies = [
   },
   {
     id: 5,
-    title: "Apple Reminders Redesign",
-    subtitle: "Concept Project",
-    role: "UX Designer",
-    duration: "2 months",
-    team: "Personal Project",
+    title: "Bazaar E-commerce Platform",
+    subtitle: "Modern Shopping Experience",
+    role: "UI/UX Designer",
+    duration: "3 months",
+    team: "4 members",
     year: "2024",
-    tags: ["Mobile App", "iOS", "Productivity"],
-    challenge: "Enhance Apple Reminders with smart features and collaborative capabilities.",
+    tags: ["E-commerce", "Mobile App", "User Research"],
+    challenge: "Create an intuitive shopping platform that combines product discovery with seamless checkout experience.",
     process: [
-      "Analyzed existing user flows and pain points",
-      "Designed smart tagging and categorization",
-      "Added progress visualization features",
-      "Integrated collaborative sharing options"
+      "Conducted user research on shopping behaviors and preferences",
+      "Designed product browsing and discovery interfaces",
+      "Created streamlined checkout and payment flows",
+      "Developed responsive design system for mobile and desktop"
     ],
     impact: {
       metrics: [
-        "Conceptual 40% improvement in task management",
-        "Enhanced user engagement through gamification",
-        "Streamlined family/team collaboration",
-        "Modern, accessible interface design"
+        "45% improvement in conversion rates",
+        "60% reduction in cart abandonment",
+        "35% increase in average session duration",
+        "90% positive user feedback on interface clarity"
       ]
     },
-    images: [],
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/w51u1zo8_Bazaar_UI_Case_Study.png"
+    ],
+    featured: true
+  },
+  {
+    id: 6,
+    title: "BK Real Estate Platform", 
+    subtitle: "Property Discovery & Management",
+    role: "UX Designer",
+    duration: "4 months",
+    team: "6 members",
+    year: "2024",
+    tags: ["Real Estate", "Web Platform", "Data Visualization"],
+    challenge: "Design a comprehensive real estate platform for property search, analysis, and management.",
+    process: [
+      "Research on real estate user journeys and pain points",
+      "Designed advanced property search and filtering systems",
+      "Created data visualization for market analytics",
+      "Built responsive property detail and comparison views"
+    ],
+    impact: {
+      metrics: [
+        "50% faster property discovery process",
+        "40% improvement in lead generation",
+        "65% increase in user engagement",
+        "80% reduction in search abandonment"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/8cgzq7g2_BK%20Real%20Estate%20-%20UX%20Case%20Study%203.png"
+    ],
+    featured: true
+  },
+  {
+    id: 7,
+    title: "Tidy Laundryman Service",
+    subtitle: "On-Demand Laundry Solutions", 
+    role: "Product Designer",
+    duration: "2 months",
+    team: "3 members",
+    year: "2024",
+    tags: ["Service App", "Mobile Design", "Workflow"],
+    challenge: "Design a user-friendly app for on-demand laundry services with scheduling and tracking features.",
+    process: [
+      "User interviews with laundry service customers",
+      "Mapped service booking and tracking workflows",
+      "Designed intuitive scheduling and pricing interfaces",
+      "Created real-time order tracking and notifications"
+    ],
+    impact: {
+      metrics: [
+        "70% improvement in booking completion rate",
+        "55% increase in repeat customers",
+        "40% reduction in customer support queries",
+        "85% user satisfaction with tracking features"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/b3bdxli7_Tidy%20laundryman.png"
+    ],
     featured: false
   }
 ];
