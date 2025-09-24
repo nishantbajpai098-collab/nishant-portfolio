@@ -32,7 +32,14 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-20 bg-gray-50">
+    <section id="projects" className="py-20 bg-white relative overflow-hidden">
+      {/* Modern Background Pattern */}
+      <div className="absolute inset-0">
+        <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
+        <div className="absolute top-10 left-1/4 w-2 h-2 bg-blue-400 rounded-full animate-pulse"></div>
+        <div className="absolute top-20 right-1/4 w-3 h-3 bg-cyan-400 rounded-full animate-pulse delay-1000"></div>
+        <div className="absolute bottom-20 left-1/3 w-1 h-1 bg-indigo-400 rounded-full animate-pulse delay-2000"></div>
+      </div>
       <div className="container mx-auto px-6">
         <div className="max-w-7xl mx-auto">
           
