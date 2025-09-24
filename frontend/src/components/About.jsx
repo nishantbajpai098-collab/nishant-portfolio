@@ -91,27 +91,27 @@ const About = () => {
             <div className="space-y-8">
               
               {/* NYU MOT Program Highlight */}
-              <Card className="bg-gradient-to-br from-blue-50 to-cyan-50 border-2 border-blue-100">
+              <Card className="bg-gradient-to-br from-blue-50 to-cyan-50 border-2 border-blue-100 animate-fade-in-right animation-delay-300 hover-lift hover-glow">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
-                    <GraduationCap className="text-blue-600 mr-2" size={20} />
+                    <GraduationCap className="text-blue-600 mr-2 animate-bounce-slow" size={20} />
                     NYU Management of Technology
                   </h3>
                   <div className="space-y-3">
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-400">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 animate-pulse"></div>
                       <p className="text-gray-700">Product Management & Digital Innovation focus</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-indigo-500 rounded-full mt-2"></div>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-500">
+                      <div className="w-2 h-2 bg-indigo-500 rounded-full mt-2 animate-pulse"></div>
                       <p className="text-gray-700">UX Strategy & Agile Leadership methodologies</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2"></div>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-600">
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2 animate-pulse"></div>
                       <p className="text-gray-700">Data Analytics & Emerging Technologies</p>
                     </div>
-                    <div className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-blue-600 rounded-full mt-2"></div>
+                    <div className="flex items-start space-x-3 animate-fade-in-up animation-delay-700">
+                      <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 animate-pulse"></div>
                       <p className="text-gray-700">Bridging technology innovation with business strategy</p>
                     </div>
                   </div>
