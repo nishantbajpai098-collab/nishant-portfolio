@@ -39,11 +39,11 @@ const Projects = () => {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Featured Projects
+              Featured Case Studies
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Exploring how design strategy and user research create impactful solutions 
-              across healthcare, enterprise, and creative platforms
+              Strategic design solutions spanning healthcare innovation, e-commerce platforms, 
+              real estate technology, and service optimization
             </p>
           </div>
 
