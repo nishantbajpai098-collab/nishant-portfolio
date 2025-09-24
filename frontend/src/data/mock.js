@@ -2,17 +2,19 @@
 
 export const personalInfo = {
   name: "Nishant Vajpai",
-  title: "UX/Product Designer & Product Strategist",
+  title: "UX Strategy & Product Design Leader",
   location: "New York, NY",
-  education: "M.S. Management of Technology, NYU Tandon (2026)",
+  education: "M.S. Management of Technology, NYU Tandon (2024-2026)",
+  phone: "+1 (551) 261-1141",
   email: "nv2421@nyu.edu",
   linkedin: "linkedin.com/in/nishant-vajpai-719511191",
   behance: "behance.net/nishantbajpai",
   orcid: "0009-0001-9078-5336",
-  bio: "Product Designer shaping digital experiences at the intersection of design, technology, and strategy. Currently pursuing M.S. in Management of Technology at NYU Tandon, where I blend business leadership, technology innovation, and design thinking to create user-centric solutions across healthcare, enterprise, and digital platforms.",
-  yearsExperience: "6+",
-  projectsCompleted: "40+",
-  clientsSatisfied: "30+"
+  bio: "Highly accomplished UX/UI Design professional with a proven track record of improving user experience, streamlining design processes, and driving higher adoption rates. Currently pursuing M.S. in Management of Technology at NYU Tandon, with expertise in user research, design thinking, and agile methodologies. Passionate about leveraging AI and data analysis to inform design decisions and achieve business objectives.",
+  yearsExperience: "8+",
+  projectsCompleted: "50+",
+  clientsSatisfied: "35+",
+  currentRole: "Graduate Course Assistant at NYU Tandon School of Engineering"
 };
 
 export const skills = {
