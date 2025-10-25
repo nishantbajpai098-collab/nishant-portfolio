@@ -292,15 +292,32 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
               </CardContent>
             </Card>
 
+            {/* Reflection & Next Steps for AI projects */}
+            {project.aiEnhanced && project.reflection && (
+              <Card className="mb-8 bg-gradient-to-r from-gray-50 to-blue-50 border border-gray-200 hover-lift">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                    <CheckCircle className="text-blue-500 mr-3" size={24} />
+                    Reflection & Next Steps
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {project.reflection}
+                  </p>
+                </CardContent>
+              </Card>
+            )}
+
             {/* Tags Section */}
             <div className="mb-8">
-              <h4 className="text-lg font-semibold text-gray-900 mb-4">Technologies & Skills</h4>
+              <h4 className="text-lg font-semibold text-gray-900 mb-4">
+                {project.aiEnhanced ? 'AI Technologies & Skills' : 'Technologies & Skills'}
+              </h4>
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag, index) => (
                   <Badge 
                     key={index} 
                     variant="outline" 
-                    className="bg-white hover:bg-blue-50 border-blue-200 text-blue-700 animate-scale-in"
+                    className={`${project.aiEnhanced ? 'bg-purple-50 hover:bg-purple-100 border-purple-200 text-purple-700' : 'bg-white hover:bg-blue-50 border-blue-200 text-blue-700'} animate-scale-in`}
                     style={{animationDelay: `${index * 0.05}s`}}
                   >
                     {tag}
