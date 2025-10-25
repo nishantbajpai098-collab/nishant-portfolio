@@ -14,8 +14,8 @@ const Header = () => {
   };
 
   const downloadResume = () => {
-    // Direct download of updated resume PDF
-    const resumeUrl = 'https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/7msoy2f7_Nishant-New%20resume%20.pdf';
+    // Direct download of latest resume PDF
+    const resumeUrl = 'https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/km8fri88_Nishant%20Resume%20.pdf';
     const link = document.createElement('a');
     link.href = resumeUrl;
     link.download = 'Nishant_Vajpai_Resume.pdf';
