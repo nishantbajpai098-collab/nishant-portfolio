@@ -18,21 +18,25 @@ export const personalInfo = {
 };
 
 export const skills = {
+  aiDesign: [
+    "Generative AI-powered UX Design", "AI Co-pilot Feature Design", "Prompt Engineering for UX", 
+    "Conversational AI UX", "AI-first Product Strategy", "Predictive UX Modeling", "LLM Integration"
+  ],
+  aiTools: [
+    "Figma AI", "Galileo AI", "Uizard", "Adobe Firefly", "Midjourney", "ChatGPT", "Claude", 
+    "Gemini", "Maze AI", "AI-powered Prototyping"
+  ],
   design: [
-    "Product Management", "UX Strategy", "UI/UX Design", "AI-Enhanced UX", "Wireframing", 
+    "Product Management", "UX Strategy", "UI/UX Design", "Wireframing", 
     "Prototyping", "Human-Centered Design", "Design Systems", "Information Architecture"
   ],
   research: [
-    "User Research", "Competitive Analysis", "Usability Testing", "Empathy Mapping", "User Journey Analysis",
-    "Accessibility", "Design-to-Development Handoff", "Quality Assurance", "A/B Testing"
-  ],
-  collaboration: [
-    "Agile/Scrum", "Stakeholder Management", "Cross-Functional Team Leadership", 
-    "Client Communication", "Team Management", "Sprint Planning", "Mentorship & Training"
+    "AI-assisted Persona Development", "AI Research Synthesis", "User Journey Mapping", 
+    "Usability Testing", "Empathy Mapping", "A/B Testing", "Predictive User Behavior Analysis"
   ],
   tools: [
-    "Figma", "Adobe XD", "Zeplin", "Miro", "Jira", "Azure DevOps", "Notion",
-    "Adobe Creative Suite", "Sketch", "InVision", "Photoshop", "Illustrator", "InDesign"
+    "Figma", "Adobe XD", "Sketch", "Miro", "Jira", "Azure DevOps", "Notion",
+    "Adobe Creative Suite", "Zeplin", "InVision", "Photoshop", "Illustrator"
   ]
 };
 
