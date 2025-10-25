@@ -187,11 +187,18 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
                     <Target className="text-red-500 mr-3" size={24} />
-                    Challenge
+                    {project.aiEnhanced ? 'Problem & Context' : 'Challenge'}
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     {project.challenge}
                   </p>
+                  {project.problemContext && (
+                    <div className="mt-4 p-4 bg-red-50 border-l-4 border-red-200 rounded-r-lg">
+                      <p className="text-gray-700 text-sm italic">
+                        {project.problemContext}
+                      </p>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
 
@@ -200,7 +207,7 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
                     <Trophy className="text-green-500 mr-3" size={24} />
-                    Impact & Results
+                    Outcome & Impact
                   </h3>
                   <div className="space-y-3">
                     {project.impact.metrics.map((metric, index) => (
@@ -213,6 +220,57 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
                 </CardContent>
               </Card>
             </div>
+
+            {/* AI-Specific Sections for AI-Enhanced Projects */}
+            {project.aiEnhanced && (
+              <div className="grid md:grid-cols-2 gap-8 mb-12">
+                
+                {/* User Research & Insights */}
+                {project.userResearch && (
+                  <Card className="border-l-4 border-l-blue-500 hover-lift">
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                        <Users className="text-blue-500 mr-3" size={24} />
+                        User Research & Insights
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed text-sm">
+                        {project.userResearch}
+                      </p>
+                    </CardContent>
+                  </Card>
+                )}
+
+                {/* AI Solution Concept */}
+                {project.aiSolution && (
+                  <Card className="border-l-4 border-l-purple-500 hover-lift">
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                        <Lightbulb className="text-purple-500 mr-3" size={24} />
+                        AI Solution Concept
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed text-sm">
+                        {project.aiSolution}
+                      </p>
+                    </CardContent>
+                  </Card>
+                )}
+              </div>
+            )}
+
+            {/* Design & Prototype Section for AI projects */}
+            {project.aiEnhanced && project.designPrototype && (
+              <Card className="mb-8 bg-gradient-to-r from-purple-50 to-blue-50 border-0 hover-lift">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
+                    <Lightbulb className="text-purple-500 mr-3" size={24} />
+                    Design & Prototype
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {project.designPrototype}
+                  </p>
+                </CardContent>
+              </Card>
+            )}
 
             {/* Process Section */}
             <Card className="mb-8 bg-gradient-to-r from-blue-50 to-cyan-50 border-0 hover-lift animate-fade-in-up">
