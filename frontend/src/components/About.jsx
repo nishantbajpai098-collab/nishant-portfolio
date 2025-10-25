@@ -141,18 +141,33 @@ const About = () => {
                 </CardContent>
               </Card>
 
-              {/* Key Achievements */}
+              {/* Research Interests */}
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">
-                  Key Achievements
+                  Research Interests
                 </h3>
-                <div className="space-y-3">
-                  {achievements.slice(0, 3).map((achievement, index) => (
-                    <div key={index} className="flex items-start space-x-3">
-                      <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 animate-pulse"></div>
-                      <p className="text-gray-800 font-medium text-sm leading-relaxed">{achievement}</p>
-                    </div>
+                <div className="flex flex-wrap gap-2">
+                  {researchInterests.map((interest, index) => (
+                    <Badge 
+                      key={index} 
+                      variant="outline" 
+                      className="px-3 py-1 text-sm border-purple-300 text-purple-700 bg-purple-50 hover:bg-purple-100 transition-colors"
+                    >
+                      {interest}
+                    </Badge>
                   ))}
+                </div>
+              </div>
+
+              {/* Work Authorization */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">
+                  Work Authorization
+                </h3>
+                <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+                  <p className="text-gray-800 font-medium">
+                    🟢 Eligible for CPT / OPT (STEM) - Ready to work in the US
+                  </p>
                 </div>
               </div>
 
