@@ -19,20 +19,20 @@ export const personalInfo = {
 
 export const skills = {
   design: [
-    "Product Management", "UX Strategy", "UI/UX Design", "Wireframing", 
+    "Product Management", "UX Strategy", "UI/UX Design", "AI-Enhanced UX", "Wireframing", 
     "Prototyping", "Human-Centered Design", "Design Systems", "Information Architecture"
   ],
   research: [
-    "User Research", "Usability Testing", "Accessibility", "Design-to-Development Handoff",
-    "Quality Assurance", "A/B Testing", "User Journey Mapping"
+    "User Research", "Competitive Analysis", "Usability Testing", "Empathy Mapping", "User Journey Analysis",
+    "Accessibility", "Design-to-Development Handoff", "Quality Assurance", "A/B Testing"
   ],
   collaboration: [
     "Agile/Scrum", "Stakeholder Management", "Cross-Functional Team Leadership", 
-    "Digital Transformation", "Project Management", "Sprint Planning"
+    "Client Communication", "Team Management", "Sprint Planning", "Mentorship & Training"
   ],
   tools: [
-    "Figma", "Zeplin", "Sketch", "Adobe XD", "Adobe Creative Suite", 
-    "Jira", "Azure DevOps", "Miro", "InVision"
+    "Figma", "Adobe XD", "Zeplin", "Miro", "Jira", "Azure DevOps", "Notion",
+    "Adobe Creative Suite", "Sketch", "InVision", "Photoshop", "Illustrator", "InDesign"
   ]
 };
 
