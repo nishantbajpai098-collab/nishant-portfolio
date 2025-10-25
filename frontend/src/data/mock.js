@@ -702,8 +702,18 @@ export const education = [
 
 export const achievements = [
   "Co-authored 'Student Aspirations and Academic Confidence' published in Journal of Applied Research in Higher Education (JARHE)",
-  "Participated in multiple research projects leading to publications at international conferences",
-  "Applied AI skills in research for large-scale data analysis and trend forecasting", 
-  "Improved sprint delivery efficiency by 30% across healthcare client projects",
-  "Achieved 95% client satisfaction rate through user-centered design approaches"
+  "Apple Reminders redesign recognized by NYU faculty panel for clarity and collaboration flow",
+  "Managed 10-member design team across 3 shifts at Sun Branding Solutions",
+  "Achieved 98% accuracy in deliverables for global retail clients (Walmart, Aldi, Asda, Kingfisher)",
+  "Improved usability by 18% across key workflows in healthcare platforms",
+  "Applied AI-Enhanced UX techniques in Smart Sync feature development",
+  "Designed promotional materials for NYU TMI podcast series and events"
+];
+
+export const researchInterests = [
+  "AI-Augmented UX Design",
+  "Human-Computer Interaction (HCI)", 
+  "Economic Development through Technology Innovation",
+  "Healthcare UX and Digital Transformation",
+  "Smart Task Management and Productivity Systems"
 ];
