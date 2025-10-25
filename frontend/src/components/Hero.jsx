@@ -68,9 +68,9 @@ const Hero = () => {
               </div>
             </div>
             <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-              <span className="font-bold text-blue-700">M.S. in Management of Technology @ NYU</span> | Proven track record of 
-              <span className="font-semibold text-gray-800 bg-gradient-to-r from-yellow-200 to-yellow-300 px-2 py-1 rounded-lg"> improving user experiences</span> and 
-              driving higher adoption rates across healthcare and enterprise platforms.
+              <span className="font-bold text-blue-700">M.S. in Management of Technology @ NYU</span> | Designing 
+              <span className="font-semibold text-gray-800 bg-gradient-to-r from-yellow-200 to-yellow-300 px-2 py-1 rounded-lg"> AI-powered user experiences</span> with 
+              generative design, predictive UX, and intelligent automation across healthcare and enterprise platforms.
             </p>
           </div>
 
