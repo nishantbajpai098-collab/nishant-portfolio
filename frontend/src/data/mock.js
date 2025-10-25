@@ -508,6 +508,64 @@ export const caseStudies = [
       "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/u1o96gn4_Wellserv%20-%20Next1%20-%20SP47%20-%2062489%20_%20IVR_%20Ability%20to%20search%20member%20and%20place%20an%20outbound%20call..png"
     ],
     featured: false
+  },
+  {
+    id: 17,
+    title: "Apple Reminders Redesign",
+    subtitle: "AI-Enhanced Smart Task Management",
+    role: "UX Designer",
+    duration: "3 months",
+    team: "Personal Project - NYU Studio",
+    year: "2025",
+    tags: ["Mobile App", "iOS", "AI Integration", "Productivity"],
+    challenge: "Redesign Apple Reminders with AI-enhanced features to improve task management efficiency and user collaboration through smart automation and contextual reminders.",
+    process: [
+      "Conducted comprehensive user research and competitive analysis",
+      "Designed AI-assisted 'Smart Sync' feature for contextual reminders",
+      "Created enhanced collaboration flows and shared task management",
+      "Developed accessible interface with improved information architecture",
+      "Prototyped and tested smart notification systems"
+    ],
+    impact: {
+      metrics: [
+        "Recognized by faculty panel for clarity and collaboration flow",
+        "40% improvement in task completion efficiency (projected)",
+        "Enhanced accessibility and user engagement design",
+        "Seamless integration of AI features without complexity"
+      ]
+    },
+    images: [],
+    featured: true
+  },
+  {
+    id: 18,
+    title: "Event Design & Brand Identity",
+    subtitle: "NYU Podcast Series Visual Identity",
+    role: "Graphic Designer & Event Organizer",
+    duration: "2 months",
+    team: "Tandon Management Initiative (TMI)",
+    year: "2025",
+    tags: ["Event Design", "Branding", "Marketing", "Podcast"],
+    challenge: "Design comprehensive visual identity and promotional materials for NYU's podcast series focusing on audience engagement and professional event marketing.",
+    process: [
+      "Developed cohesive brand identity for podcast series",
+      "Created promotional flyers and event marketing materials",
+      "Designed visual assets for audience engagement across platforms",
+      "Coordinated design consistency across all marketing touchpoints"
+    ],
+    impact: {
+      metrics: [
+        "Successfully launched podcast series with strong visual identity",
+        "Increased event attendance through effective promotional design",
+        "Enhanced brand recognition for TMI initiatives",
+        "Professional marketing materials supporting long-term growth"
+      ]
+    },
+    images: [
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/bc48ipsq_Flayer-1.jpg",
+      "https://customer-assets.emergentagent.com/job_design-portfolio-169/artifacts/5hxhrvsf_Flayer.jpg"
+    ],
+    featured: true
   }
 ];
 
