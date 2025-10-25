@@ -71,11 +71,11 @@ const Contact = () => {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Let's Work Together
+              Let's Build the Future
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Ready to create exceptional user experiences? I'd love to hear about your project 
-              and discuss how we can bring your ideas to life.
+              Ready to create AI-powered user experiences that transform industries? 
+              Let's collaborate on building intelligent UX solutions that make a difference.
             </p>
           </div>
 
