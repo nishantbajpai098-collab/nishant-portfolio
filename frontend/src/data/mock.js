@@ -620,12 +620,13 @@ export const publications = [
 export const workExperience = [
   {
     company: "New York University Tandon School of Engineering",
-    position: "Graduate Course Assistant",
+    position: "Graduate Course Assistant & Podcast Organizer",
     location: "Brooklyn, NY",
-    duration: "09/2025 - Present",
+    duration: "09/2024 - Present",
     achievements: [
       "Supporting 100+ students, enhancing participation and retention",
       "Streamlined course materials, reducing administrative delays by 20%",
+      "Designed promotional flyers and visuals for TMI podcast series",
       "Collaborating on faculty research, contributing to publications and conferences"
     ]
   },
@@ -635,11 +636,12 @@ export const workExperience = [
     location: "Hyderabad, India",
     duration: "06/2022 - 08/2024",
     achievements: [
-      "Directed end-to-end design for U.S. healthcare clients (WellView, Davita, HealthDyne)",
-      "Improved sprint delivery efficiency by 30% through Jira and Azure DevOps",
-      "Enhanced usability scores through user research and iterative prototyping",
-      "Achieved 95% client satisfaction through stakeholder reviews",
-      "Reduced implementation defects through workflow alignment across teams"
+      "Directed end-to-end design for enterprise healthcare and insurance platforms",
+      "Worked with U.S. healthcare clients (WellDyne, Davita, Orchestra Rx)",
+      "Improved usability by 18% across key workflows through user research",
+      "Reduced development time by 15% with scalable design systems",
+      "Improved sprint delivery efficiency by 30% using Agile methodologies",
+      "Achieved 95% client satisfaction through stakeholder collaboration"
     ]
   },
   {
@@ -648,9 +650,10 @@ export const workExperience = [
     location: "Pune, India",
     duration: "09/2020 - 12/2021",
     achievements: [
-      "Increased onboarding efficiency by 15% through mentorship and task structuring",
-      "Improved accessibility and user retention through research and testing",
-      "Reduced design errors by 20% through standardized QA processes"
+      "Conducted end-to-end UX research for multiple marketing campaigns",
+      "Performed empathy mapping and user journey analysis",
+      "Reduced design review time by 30% through improved IA and prototyping",
+      "Increased onboarding efficiency by 15% through mentorship"
     ]
   },
   {
@@ -659,20 +662,23 @@ export const workExperience = [
     location: "Bangalore, India", 
     duration: "11/2019 - 09/2020",
     achievements: [
-      "Built responsive wireframes, improving developer handoff efficiency by 15%",
-      "Created scalable visual layouts resulting in accelerated delivery",
-      "Enhanced design consistency through organized asset libraries"
+      "Led creative quality control for GateHouse Media (USA)",
+      "Ensured brand consistency across 100+ assets weekly",
+      "Improved campaign turnaround time and reduced rework by 20%",
+      "Created visual guidelines and reusable design templates"
     ]
   },
   {
     company: "Sun Branding Solutions",
-    position: "Executive Production",
+    position: "QC Leader (Promoted from Designer)",
     location: "Bangalore, India",
     duration: "11/2016 - 10/2019", 
     achievements: [
-      "Produced digital and print graphics ensuring brand consistency",
-      "Coordinated project schedules to deliver 100% of assets on time",
-      "Collaborated with teams to align visuals with client brand strategies"
+      "Supported global retail clients: Aldi, Asda, Walmart, Kingfisher",
+      "Promoted from Designer → QA Specialist → QC Leader",
+      "Managed 10-member team across 3 shifts",
+      "Achieved 98% accuracy in deliverables through quality protocols",
+      "Created print-ready packaging artwork to strict brand standards"
     ]
   }
 ];
