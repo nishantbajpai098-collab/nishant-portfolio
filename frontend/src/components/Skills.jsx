@@ -15,32 +15,39 @@ import { skills } from '../data/mock';
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Design & UX",
-      icon: Palette,
-      skills: skills.design,
+      title: "AI & Intelligent Design",
+      icon: Lightbulb,
+      skills: skills.aiDesign,
       color: "blue",
+      description: "Generative AI-powered UX design and intelligent automation"
+    },
+    {
+      title: "AI Tools & Technologies", 
+      icon: Code,
+      skills: skills.aiTools,
+      color: "purple",
+      description: "AI-powered design tools and generative platforms"
+    },
+    {
+      title: "UX Design & Research",
+      icon: Palette, 
+      skills: skills.design,
+      color: "green",
       description: "User-centered design methodologies and product management"
     },
     {
-      title: "Research & Testing", 
+      title: "Research & Analysis",
       icon: BarChart3,
       skills: skills.research,
-      color: "purple",
-      description: "User research, testing, and quality assurance"
+      color: "cyan",
+      description: "AI-assisted research and predictive user behavior analysis"
     },
     {
-      title: "Collaboration & Leadership",
-      icon: Users, 
-      skills: skills.collaboration,
-      color: "green",
-      description: "Cross-functional leadership and project management"
-    },
-    {
-      title: "Tools & Technologies",
+      title: "Design Tools & Platforms",
       icon: Wrench,
       skills: skills.tools,
       color: "orange",
-      description: "Design tools and development platforms"
+      description: "Professional design tools and development platforms"
     }
   ];
 
