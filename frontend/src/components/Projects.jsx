@@ -20,6 +20,7 @@ const Projects = () => {
   const [showFilters, setShowFilters] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [showAllProjects, setShowAllProjects] = useState(false);
 
   // Get unique tags for filtering
   const allTags = [...new Set(caseStudies.flatMap(study => study.tags))];
@@ -28,6 +29,11 @@ const Projects = () => {
   const filteredStudies = selectedFilter === 'all' 
     ? caseStudies 
     : caseStudies.filter(study => study.tags.includes(selectedFilter));
+
+  // Show only featured projects initially, or all when toggled
+  const displayedStudies = showAllProjects 
+    ? filteredStudies 
+    : filteredStudies.filter(study => study.featured || study.id <= 3);
 
   const viewCaseStudy = (id) => {
     const project = caseStudies.find(study => study.id === id);
@@ -40,6 +46,10 @@ const Projects = () => {
   const closeModal = () => {
     setIsModalOpen(false);
     setSelectedProject(null);
+  };
+
+  const toggleAllProjects = () => {
+    setShowAllProjects(!showAllProjects);
   };
 
   return (
