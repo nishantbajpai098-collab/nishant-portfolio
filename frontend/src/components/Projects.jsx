@@ -278,12 +278,18 @@ const Projects = () => {
             <Button 
               variant="outline" 
               size="lg"
-              onClick={() => alert('All projects view will be implemented in next iteration')}
-              className="border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600"
+              onClick={toggleAllProjects}
+              className="border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600 transition-all duration-300"
             >
-              View All Projects
+              {showAllProjects ? 'Show Featured Projects' : 'View All Projects'}
               <ExternalLink size={16} className="ml-2" />
             </Button>
+            <p className="text-sm text-gray-500 mt-2">
+              {showAllProjects 
+                ? `Showing all ${filteredStudies.length} projects` 
+                : `Showing ${displayedStudies.length} featured projects of ${filteredStudies.length} total`
+              }
+            </p>
           </div>
         </div>
       </div>
