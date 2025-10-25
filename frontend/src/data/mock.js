@@ -12,8 +12,8 @@ export const personalInfo = {
   orcid: "0009-0001-9078-5336",
   bio: "Highly accomplished UX/UI Design professional with a proven track record of improving user experience, streamlining design processes, and driving higher adoption rates. Currently pursuing M.S. in Management of Technology at NYU Tandon, with expertise in user research, design thinking, and agile methodologies. Passionate about leveraging AI and data analysis to inform design decisions and achieve business objectives.",
   yearsExperience: "8+",
-  projectsCompleted: "50+",
-  clientsSatisfied: "35+",
+  projectsCompleted: "55+",
+  clientsSatisfied: "40+",
   currentRole: "Graduate Course Assistant at NYU Tandon School of Engineering"
 };
 
